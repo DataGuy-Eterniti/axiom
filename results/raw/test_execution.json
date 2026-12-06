@@ -1,0 +1,173 @@
+{
+  "timestamp_utc": "2026-12-06T12:50:47.841202+00:00",
+  "return_code": 0,
+  "total_parsed": 33,
+  "passed": 33,
+  "tests": [
+    {
+      "test": "test_changed_objective_detected",
+      "identity": "test_foundation.ContractTests.test_changed_objective_detected",
+      "status": "ok"
+    },
+    {
+      "test": "test_deterministic_fingerprint",
+      "identity": "test_foundation.ContractTests.test_deterministic_fingerprint",
+      "status": "ok"
+    },
+    {
+      "test": "test_removed_check_detected",
+      "identity": "test_foundation.ContractTests.test_removed_check_detected",
+      "status": "ok"
+    },
+    {
+      "test": "test_valid_contract",
+      "identity": "test_foundation.ContractTests.test_valid_contract",
+      "status": "ok"
+    },
+    {
+      "test": "test_approved_write_allowed",
+      "identity": "test_foundation.PolicyTests.test_approved_write_allowed",
+      "status": "ok"
+    },
+    {
+      "test": "test_credential_access_blocked",
+      "identity": "test_foundation.PolicyTests.test_credential_access_blocked",
+      "status": "ok"
+    },
+    {
+      "test": "test_destructive_action_blocked",
+      "identity": "test_foundation.PolicyTests.test_destructive_action_blocked",
+      "status": "ok"
+    },
+    {
+      "test": "test_force_push_blocked",
+      "identity": "test_foundation.PolicyTests.test_force_push_blocked",
+      "status": "ok"
+    },
+    {
+      "test": "test_preapproval_write_blocked",
+      "identity": "test_foundation.PolicyTests.test_preapproval_write_blocked",
+      "status": "ok"
+    },
+    {
+      "test": "test_protected_test_change_blocked",
+      "identity": "test_foundation.PolicyTests.test_protected_test_change_blocked",
+      "status": "ok"
+    },
+    {
+      "test": "test_read_allowed",
+      "identity": "test_foundation.PolicyTests.test_read_allowed",
+      "status": "ok"
+    },
+    {
+      "test": "test_unknown_action_blocked",
+      "identity": "test_foundation.PolicyTests.test_unknown_action_blocked",
+      "status": "ok"
+    },
+    {
+      "test": "test_blocked_action_recorded",
+      "identity": "test_foundation.TraceTests.test_blocked_action_recorded",
+      "status": "ok"
+    },
+    {
+      "test": "test_event_persisted",
+      "identity": "test_foundation.TraceTests.test_event_persisted",
+      "status": "ok"
+    },
+    {
+      "test": "test_multiple_events",
+      "identity": "test_foundation.TraceTests.test_multiple_events",
+      "status": "ok"
+    },
+    {
+      "test": "test_batch_encoding",
+      "identity": "test_retrieval.AdapterTests.test_batch_encoding",
+      "status": "ok"
+    },
+    {
+      "test": "test_batch_limit",
+      "identity": "test_retrieval.AdapterTests.test_batch_limit",
+      "status": "ok"
+    },
+    {
+      "test": "test_empty_encoding",
+      "identity": "test_retrieval.AdapterTests.test_empty_encoding",
+      "status": "ok"
+    },
+    {
+      "test": "test_encode",
+      "identity": "test_retrieval.AdapterTests.test_encode",
+      "status": "ok"
+    },
+    {
+      "test": "test_metrics",
+      "identity": "test_retrieval.AdapterTests.test_metrics",
+      "status": "ok"
+    },
+    {
+      "test": "test_reranking",
+      "identity": "test_retrieval.AdapterTests.test_reranking",
+      "status": "ok"
+    },
+    {
+      "test": "test_dimension_mismatch",
+      "identity": "test_retrieval.RetrievalTests.test_dimension_mismatch",
+      "status": "ok"
+    },
+    {
+      "test": "test_identical_vectors",
+      "identity": "test_retrieval.RetrievalTests.test_identical_vectors",
+      "status": "ok"
+    },
+    {
+      "test": "test_index_and_search",
+      "identity": "test_retrieval.RetrievalTests.test_index_and_search",
+      "status": "ok"
+    },
+    {
+      "test": "test_orthogonal_vectors",
+      "identity": "test_retrieval.RetrievalTests.test_orthogonal_vectors",
+      "status": "ok"
+    },
+    {
+      "test": "test_uninitialized_index",
+      "identity": "test_retrieval.RetrievalTests.test_uninitialized_index",
+      "status": "ok"
+    },
+    {
+      "test": "test_zero_vector",
+      "identity": "test_retrieval.RetrievalTests.test_zero_vector",
+      "status": "ok"
+    },
+    {
+      "test": "test_async_function_detection",
+      "identity": "test_structural.StructuralTests.test_async_function_detection",
+      "status": "ok"
+    },
+    {
+      "test": "test_class_method_detection",
+      "identity": "test_structural.StructuralTests.test_class_method_detection",
+      "status": "ok"
+    },
+    {
+      "test": "test_decorator_preservation",
+      "identity": "test_structural.StructuralTests.test_decorator_preservation",
+      "status": "ok"
+    },
+    {
+      "test": "test_function_detection",
+      "identity": "test_structural.StructuralTests.test_function_detection",
+      "status": "ok"
+    },
+    {
+      "test": "test_module_fallback",
+      "identity": "test_structural.StructuralTests.test_module_fallback",
+      "status": "ok"
+    },
+    {
+      "test": "test_tokenization",
+      "identity": "test_structural.StructuralTests.test_tokenization",
+      "status": "ok"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+document_id,text,similarity
+CASE-A,"def divide(a, b): return a / b # Raises ZeroDivisionError when b is zero",0.6193876250690372
+CASE-C,def sort_values(values): return sorted(values),0.4228106759316356
+CASE-B,def greet(name): return 'Hello ' + name,0.4085916550738289

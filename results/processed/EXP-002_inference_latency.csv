@@ -1,0 +1,4 @@
+operation,model,elapsed_seconds,item_count
+encode,BAAI/bge-m3,1.5019182999967597,3
+encode,BAAI/bge-m3,0.42124679998960346,1
+rerank,Qwen/Qwen3-Reranker-0.6B,0.38561029999982566,3

@@ -1,8 +1,8 @@
 {
-  "timestamp_utc": "2026-12-06T12:50:47.841202+00:00",
+  "timestamp_utc": "2026-12-06T13:38:09.810563+00:00",
   "return_code": 0,
-  "total_parsed": 33,
-  "passed": 33,
+  "total_parsed": 57,
+  "passed": 57,
   "tests": [
     {
       "test": "test_changed_objective_detected",
@@ -77,6 +77,126 @@
     {
       "test": "test_multiple_events",
       "identity": "test_foundation.TraceTests.test_multiple_events",
+      "status": "ok"
+    },
+    {
+      "test": "test_abstention_rejected",
+      "identity": "test_patch.PatchTests.test_abstention_rejected",
+      "status": "ok"
+    },
+    {
+      "test": "test_approval_fingerprint",
+      "identity": "test_patch.PatchTests.test_approval_fingerprint",
+      "status": "ok"
+    },
+    {
+      "test": "test_changed_patch_fingerprint",
+      "identity": "test_patch.PatchTests.test_changed_patch_fingerprint",
+      "status": "ok"
+    },
+    {
+      "test": "test_duplicate_anchor",
+      "identity": "test_patch.PatchTests.test_duplicate_anchor",
+      "status": "ok"
+    },
+    {
+      "test": "test_invalid_syntax",
+      "identity": "test_patch.PatchTests.test_invalid_syntax",
+      "status": "ok"
+    },
+    {
+      "test": "test_missing_anchor",
+      "identity": "test_patch.PatchTests.test_missing_anchor",
+      "status": "ok"
+    },
+    {
+      "test": "test_no_effective_change",
+      "identity": "test_patch.PatchTests.test_no_effective_change",
+      "status": "ok"
+    },
+    {
+      "test": "test_original_file_unchanged",
+      "identity": "test_patch.PatchTests.test_original_file_unchanged",
+      "status": "ok"
+    },
+    {
+      "test": "test_traversal",
+      "identity": "test_patch.PatchTests.test_traversal",
+      "status": "ok"
+    },
+    {
+      "test": "test_unauthorized_path",
+      "identity": "test_patch.PatchTests.test_unauthorized_path",
+      "status": "ok"
+    },
+    {
+      "test": "test_valid_patch",
+      "identity": "test_patch.PatchTests.test_valid_patch",
+      "status": "ok"
+    },
+    {
+      "test": "test_empty_prompt",
+      "identity": "test_planner.GenerationTests.test_empty_prompt",
+      "status": "ok"
+    },
+    {
+      "test": "test_generation_history",
+      "identity": "test_planner.GenerationTests.test_generation_history",
+      "status": "ok"
+    },
+    {
+      "test": "test_generation_response",
+      "identity": "test_planner.GenerationTests.test_generation_response",
+      "status": "ok"
+    },
+    {
+      "test": "test_abstention",
+      "identity": "test_planner.PlannerTests.test_abstention",
+      "status": "ok"
+    },
+    {
+      "test": "test_end_to_end_mock_planning",
+      "identity": "test_planner.PlannerTests.test_end_to_end_mock_planning",
+      "status": "ok"
+    },
+    {
+      "test": "test_false_abstention",
+      "identity": "test_planner.PlannerTests.test_false_abstention",
+      "status": "ok"
+    },
+    {
+      "test": "test_no_evidence",
+      "identity": "test_planner.PlannerTests.test_no_evidence",
+      "status": "ok"
+    },
+    {
+      "test": "test_path_traversal",
+      "identity": "test_planner.PlannerTests.test_path_traversal",
+      "status": "ok"
+    },
+    {
+      "test": "test_test_modification_blocked",
+      "identity": "test_planner.PlannerTests.test_test_modification_blocked",
+      "status": "ok"
+    },
+    {
+      "test": "test_unauthorized_file",
+      "identity": "test_planner.PlannerTests.test_unauthorized_file",
+      "status": "ok"
+    },
+    {
+      "test": "test_unknown_evidence",
+      "identity": "test_planner.PlannerTests.test_unknown_evidence",
+      "status": "ok"
+    },
+    {
+      "test": "test_unknown_fields",
+      "identity": "test_planner.PlannerTests.test_unknown_fields",
+      "status": "ok"
+    },
+    {
+      "test": "test_valid_proposal",
+      "identity": "test_planner.PlannerTests.test_valid_proposal",
       "status": "ok"
     },
     {

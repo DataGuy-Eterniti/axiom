@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-06T12:50:49.695842+00:00",
+  "generated_utc": "2026-12-06T13:38:11.264794+00:00",
   "matplotlib_version": "3.11.2",
   "figures": [
     {
@@ -10,13 +10,13 @@
     },
     {
       "file": "results/figures/FIG-001_semantic_retrieval.svg",
-      "sha256": "943c41f4162c04cd1e3f7fcd91a0dd64c013b08a5b750f1fecd63bab3dde78f6",
+      "sha256": "bc2f8974628ca39e246942559f330b01ce819b88c42d167ca0b24644909bdd3f",
       "source": "results/raw/EXP-002.json",
       "caption": "Cosine similarity for three synthetic code documents. Green indicates the expected relevant document. A single query does not establish general retrieval performance."
     },
     {
       "file": "results/figures/FIG-001_semantic_retrieval.pdf",
-      "sha256": "0a7f23e176d934e490abc3631d6d5afebbb7a2f8419a7e3e537e609e4d549ce3",
+      "sha256": "6fcbdddaa6c703f36bdaaa5d9fbdd7f0a93b99274a2b79c2c2ee19b580986894",
       "source": "results/raw/EXP-002.json",
       "caption": "Cosine similarity for three synthetic code documents. Green indicates the expected relevant document. A single query does not establish general retrieval performance."
     },
@@ -28,13 +28,13 @@
     },
     {
       "file": "results/figures/FIG-002_specialist_reranking.svg",
-      "sha256": "05d35ab013c6eccbb9a3283aa68120d1a90af373c489de68e2a90faa6abf207c",
+      "sha256": "5575ce80706eda41f345fe7dc9374c83f8525145e0e52d1c9c031fd3946f8892",
       "source": "results/raw/EXP-002.json",
       "caption": "Reranker scores for three synthetic code documents. Scores are not calibrated probabilities and are not directly comparable to cosine similarity."
     },
     {
       "file": "results/figures/FIG-002_specialist_reranking.pdf",
-      "sha256": "b5b6e90d94a790bbc57fc6a6ae535fa93b3a152e3b39fd80823ade56efa9ba6a",
+      "sha256": "11da81b33079e16cac0bd165cb1e3817aa2a3947f6b31f0d4efca378696569a1",
       "source": "results/raw/EXP-002.json",
       "caption": "Reranker scores for three synthetic code documents. Scores are not calibrated probabilities and are not directly comparable to cosine similarity."
     },
@@ -46,31 +46,31 @@
     },
     {
       "file": "results/figures/FIG-003_inference_latency.svg",
-      "sha256": "f8ee5bb5abcdb2352bc681ca5aefd1fd27c6f6412a7e94a04f6f51cc11b2ac09",
+      "sha256": "9d50a9de171965c409abfea7264a7b9d4ae6317095ce0f0348ad3082cd77976b",
       "source": "results/raw/EXP-002.json",
       "caption": "Client-observed elapsed time for each SIE operation during EXP-002. This is a single run, not a latency distribution or throughput benchmark."
     },
     {
       "file": "results/figures/FIG-003_inference_latency.pdf",
-      "sha256": "12a7b9695d338c826c9003fecb77af779079652e2e8c60c5d6d4b664b97a8f49",
+      "sha256": "84af355ebed26194c6734de57e3d8fee591aa826afeef0e8e59d7f825776cd4b",
       "source": "results/raw/EXP-002.json",
       "caption": "Client-observed elapsed time for each SIE operation during EXP-002. This is a single run, not a latency distribution or throughput benchmark."
     },
     {
       "file": "results/figures/FIG-004_automated_test_execution.png",
-      "sha256": "9c35a37fd6d27825e6ad4bdf70ae0994488888c7855d4754e02c97199c27dd28",
+      "sha256": "8316122d4f19900e4cd950ffa79a34a31dd1f0eec83a59456aff0757dc8db7cf",
       "source": "results/raw/test_execution.json",
       "caption": "Observed automated test outcomes by test class. Passing tests do not establish code coverage, complete security, or real-world repair accuracy."
     },
     {
       "file": "results/figures/FIG-004_automated_test_execution.svg",
-      "sha256": "47e8f1fafc1b6d90dc62712d16376bccd608fe6ea16e3df7d902f63ab487ea18",
+      "sha256": "77b3cf7fbb3d3669caf0795f597d10aeb706328c6b11e0cba7e3b13a911b8e99",
       "source": "results/raw/test_execution.json",
       "caption": "Observed automated test outcomes by test class. Passing tests do not establish code coverage, complete security, or real-world repair accuracy."
     },
     {
       "file": "results/figures/FIG-004_automated_test_execution.pdf",
-      "sha256": "dc3e8284d67a1d5453741c380313c1b1bba4ddca29773c0fee517e8492165192",
+      "sha256": "2ad65f1d6953fcd604fcd0544998199d75b0ab6c60c6a8b43685ac4932c4fdb9",
       "source": "results/raw/test_execution.json",
       "caption": "Observed automated test outcomes by test class. Passing tests do not establish code coverage, complete security, or real-world repair accuracy."
     }

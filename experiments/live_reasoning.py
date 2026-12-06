@@ -1,4 +1,4 @@
-﻿"""EXP-003: Live SIE repair reasoning smoke test."""
+"""EXP-003: Live SIE repair reasoning smoke test."""
 
 import json
 import os
@@ -9,6 +9,7 @@ from datetime import datetime, timezone
 
 from axiom.sie.generation import GenerationAdapter
 from axiom.agent.planner import RepairPlanner
+from axiom.agent.schema import REPAIR_SCHEMA
 
 
 def main():
@@ -18,7 +19,12 @@ def main():
         )
 
     adapter = GenerationAdapter(
-        max_new_tokens=2048
+        max_new_tokens=2048,
+        grammar={
+            "json_schema": REPAIR_SCHEMA,
+            "label": "axiom_repair",
+            "strict": True,
+        },
     )
 
     planner = RepairPlanner(adapter)
@@ -52,6 +58,8 @@ def main():
         ).isoformat(),
         "model": adapter.model,
         "status": "pending",
+        "attempt": 2,
+        "structured_generation": True,
         "actual_cost_usd": None,
     }
 
@@ -83,7 +91,7 @@ def main():
             for item in adapter.history
         ]
 
-        path = Path("results/raw/EXP-003.json")
+        path = Path("results/raw/EXP-003_attempt-02.json")
 
         path.parent.mkdir(
             parents=True,

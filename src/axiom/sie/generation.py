@@ -1,4 +1,4 @@
-﻿"""Controlled SIE text generation for AXIOM."""
+"""Controlled SIE text generation for AXIOM."""
 
 import os
 import time
@@ -24,8 +24,11 @@ class GenerationAdapter:
         client=None,
         model=None,
         max_new_tokens=2048,
+        grammar=None,
     ):
         self.client = client
+        self._injected_client = client is not None
+        self.grammar = grammar
         self.model = model or os.getenv(
             "SIE_GENERATION_MODEL"
         )
@@ -66,9 +69,16 @@ class GenerationAdapter:
         if not isinstance(prompt, str) or not prompt.strip():
             raise ValueError("Prompt cannot be empty.")
 
+        if not self._injected_client and os.getenv("AXIOM_ALLOW_LIVE_SIE") != "1":
+            raise PermissionError("Live inference is disabled.")
+
         self._connect()
 
         started = time.perf_counter()
+
+        options = {}
+        if self.grammar is not None:
+            options["grammar"] = self.grammar
 
         result = self.client.generate(
             model=self.model,
@@ -77,6 +87,7 @@ class GenerationAdapter:
             temperature=0.1,
             seed=42,
             max_oom_retries=0,
+            **options,
         )
 
         elapsed = time.perf_counter() - started

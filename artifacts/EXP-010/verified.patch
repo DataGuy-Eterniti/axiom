@@ -1,0 +1,11 @@
+--- original/orders.py
++++ candidate/orders.py
+@@ -1,7 +1,7 @@
+ def order_total(items):
+     total = 0
+     for price, quantity in items:
+-        total += price
++        total += price * quantity
+     return total
+ 
+ 

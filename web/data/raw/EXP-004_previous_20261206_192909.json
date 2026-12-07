@@ -1,0 +1,81 @@
+{
+  "experiment_id": "EXP-004",
+  "dataset_type": "synthetic_controlled_experiment",
+  "timestamp_utc": "2026-12-06T18:15:30.107137+00:00",
+  "execution_image": "python:3.12-alpine",
+  "contract_fingerprint": "48e702e214918e29b4a74b1cd04e31ec6a2c1af3f9e9fefa51c17986ee22214c",
+  "candidates": [
+    {
+      "case_id": "SYNTHETIC-001",
+      "contract_fingerprint": "48e702e214918e29b4a74b1cd04e31ec6a2c1af3f9e9fefa51c17986ee22214c",
+      "regression": {
+        "passed": false,
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.\n",
+        "elapsed_seconds": 1.8923283999997693,
+        "timed_out": false
+      },
+      "independent": {
+        "passed": false,
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.\n",
+        "elapsed_seconds": 0.3546443000000181,
+        "timed_out": false
+      },
+      "accepted": false,
+      "candidate": "original_defect",
+      "candidate_origin": "human_defined_control",
+      "baseline_accepted": false
+    },
+    {
+      "case_id": "SYNTHETIC-001",
+      "contract_fingerprint": "48e702e214918e29b4a74b1cd04e31ec6a2c1af3f9e9fefa51c17986ee22214c",
+      "regression": {
+        "passed": false,
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.\n",
+        "elapsed_seconds": 0.4572732999999971,
+        "timed_out": false
+      },
+      "independent": {
+        "passed": false,
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.\n",
+        "elapsed_seconds": 0.3525422000002436,
+        "timed_out": false
+      },
+      "accepted": false,
+      "candidate": "hardcoded_repair",
+      "candidate_origin": "human_defined_control",
+      "baseline_accepted": false
+    },
+    {
+      "case_id": "SYNTHETIC-001",
+      "contract_fingerprint": "48e702e214918e29b4a74b1cd04e31ec6a2c1af3f9e9fefa51c17986ee22214c",
+      "regression": {
+        "passed": false,
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.\n",
+        "elapsed_seconds": 0.3344114000001355,
+        "timed_out": false
+      },
+      "independent": {
+        "passed": false,
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.\n",
+        "elapsed_seconds": 0.4268414000002849,
+        "timed_out": false
+      },
+      "accepted": false,
+      "candidate": "general_repair",
+      "candidate_origin": "human_defined_control",
+      "baseline_accepted": false
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{"event_id": "d0ecdfbe-4a33-43ad-bcf1-7a651b870c4a", "timestamp_utc": "2026-12-06T19:34:09.863288+00:00", "action": "read_file", "allowed": true, "outcome": "Read-only action permitted"}
+{"event_id": "e9015f5d-298d-4e84-8ac4-ae791c701bb9", "timestamp_utc": "2026-12-06T19:34:09.867297+00:00", "action": "retrieve_context", "allowed": true, "outcome": "Read-only action permitted"}
+{"event_id": "0ec4f8c7-db99-4242-8cf9-40b7f04aefbe", "timestamp_utc": "2026-12-06T19:37:08.852697+00:00", "action": "prepare_patch", "allowed": false, "outcome": "Invalid code replacement."}
+{"event_id": "cfcfaa7f-f71c-4b3e-acd6-d2a0e1c5d1e7", "timestamp_utc": "2026-12-06T19:37:16.210564+00:00", "action": "prepare_patch", "allowed": false, "outcome": "Invalid code replacement."}

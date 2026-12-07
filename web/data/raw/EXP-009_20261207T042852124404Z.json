@@ -1,0 +1,18 @@
+{
+  "experiment_id": "EXP-009",
+  "timestamp_utc": "2026-12-07T04:28:52.119363+00:00",
+  "mode": "offline_model_output_recovery",
+  "source_experiment": "EXP-008_20261206T225125923256Z.json",
+  "source_report_sha256": "33702110a9b1d6c65302c1d1cbbdc59b0a837fc35419a8571d5db344e6818c14",
+  "generation_model": "Qwen/Qwen3.5-4B",
+  "original_finish_reason": "length",
+  "identical_function_count": 8,
+  "function_name": "order_total",
+  "signature_preserved": true,
+  "syntax_valid": true,
+  "candidate_sha256": "b8a2fb6b42e81d9a43d681e912c91593f473c8dda7b9bf3fad8973bfd69bfe96",
+  "new_inference_calls": 0,
+  "additional_inference_cost_usd": 0,
+  "behavioural_verification": "pending",
+  "status": "candidate_recovered"
+}

@@ -1,8 +1,8 @@
 {
-  "timestamp_utc": "2026-12-06T13:38:09.810563+00:00",
+  "timestamp_utc": "2026-12-06T18:16:04.007476+00:00",
   "return_code": 0,
-  "total_parsed": 57,
-  "passed": 57,
+  "total_parsed": 64,
+  "passed": 64,
   "tests": [
     {
       "test": "test_changed_objective_detected",
@@ -287,6 +287,41 @@
     {
       "test": "test_tokenization",
       "identity": "test_structural.StructuralTests.test_tokenization",
+      "status": "ok"
+    },
+    {
+      "test": "test_both_checks_pass",
+      "identity": "test_verification.VerificationTests.test_both_checks_pass",
+      "status": "ok"
+    },
+    {
+      "test": "test_contract_fingerprint",
+      "identity": "test_verification.VerificationTests.test_contract_fingerprint",
+      "status": "ok"
+    },
+    {
+      "test": "test_contract_tampering_blocked",
+      "identity": "test_verification.VerificationTests.test_contract_tampering_blocked",
+      "status": "ok"
+    },
+    {
+      "test": "test_empty_contract_rejected",
+      "identity": "test_verification.VerificationTests.test_empty_contract_rejected",
+      "status": "ok"
+    },
+    {
+      "test": "test_execution_timeout_not_passed",
+      "identity": "test_verification.VerificationTests.test_execution_timeout_not_passed",
+      "status": "ok"
+    },
+    {
+      "test": "test_hardcoded_repair_rejected",
+      "identity": "test_verification.VerificationTests.test_hardcoded_repair_rejected",
+      "status": "ok"
+    },
+    {
+      "test": "test_regression_failure_rejected",
+      "identity": "test_verification.VerificationTests.test_regression_failure_rejected",
       "status": "ok"
     }
   ]

@@ -1,0 +1,4 @@
+{"event_id": "e3ced479-f79a-42b9-a5c8-934e6a27b831", "timestamp_utc": "2026-12-06T19:01:46.367626+00:00", "action": "read_file", "allowed": true, "outcome": "Read-only action permitted"}
+{"event_id": "67602ea1-4c1a-43a3-821b-faeccf0d43e9", "timestamp_utc": "2026-12-06T19:01:46.367626+00:00", "action": "retrieve_context", "allowed": true, "outcome": "Read-only action permitted"}
+{"event_id": "1ce1ba57-5670-41a4-8b0d-faed41f9f090", "timestamp_utc": "2026-12-06T19:01:52.925966+00:00", "action": "prepare_patch", "allowed": false, "outcome": "Expecting property name enclosed in double quotes: line 4 column 3 (char 133)"}
+{"event_id": "d8c111e9-d56c-4774-902f-9b433d899d12", "timestamp_utc": "2026-12-06T19:01:55.531202+00:00", "action": "prepare_patch", "allowed": false, "outcome": "Expecting property name enclosed in double quotes: line 4 column 3 (char 117)"}

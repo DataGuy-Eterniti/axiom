@@ -1,0 +1,2 @@
+{"event_id": "c28422d5-30db-4526-bc62-53df21002199", "timestamp_utc": "2026-12-06T19:52:59.668340+00:00", "action": "read_file", "allowed": true, "outcome": "Read-only action permitted"}
+{"event_id": "4d9675c7-c97b-40b9-b7e1-d3e71ccb66db", "timestamp_utc": "2026-12-06T19:52:59.670338+00:00", "action": "retrieve_context", "allowed": true, "outcome": "Read-only action permitted"}

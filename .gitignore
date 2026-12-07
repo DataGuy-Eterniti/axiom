@@ -19,3 +19,5 @@ data/raw/
 checkpoints/
 models/
 workspaces/
+.vercel/
+/site/

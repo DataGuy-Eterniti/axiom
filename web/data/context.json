@@ -1,0 +1,60 @@
+{
+  "test_execution": {
+    "timestamp_utc": "2026-12-06T18:16:04.007476+00:00",
+    "return_code": 0,
+    "total_parsed": 64,
+    "passed": 64
+  },
+  "figures": [
+    {
+      "name": "FIG-001_semantic_retrieval.svg",
+      "caption": "Cosine similarity for three synthetic code documents. Green indicates the expected relevant document. A single query does not establish general retrieval performance.",
+      "source": "results/raw/EXP-002.json",
+      "sha256": "ed94f8d598894a43be502834819edf33984ceb04ad447674d9adf3bdaee46e35"
+    },
+    {
+      "name": "FIG-002_specialist_reranking.svg",
+      "caption": "Reranker scores for three synthetic code documents. Scores are not calibrated probabilities and are not directly comparable to cosine similarity.",
+      "source": "results/raw/EXP-002.json",
+      "sha256": "c5b98094c8f34ad53daa5dcb41314eb73d02bf4d7ce28af34166ea4e98c7624b"
+    },
+    {
+      "name": "FIG-003_inference_latency.svg",
+      "caption": "Client-observed elapsed time for each SIE operation during EXP-002. This is a single run, not a latency distribution or throughput benchmark.",
+      "source": "results/raw/EXP-002.json",
+      "sha256": "c0fa4af30097fcb34e3d3a6bf41348894b96ee2ba979a2c1eb1979fe89b8840c"
+    },
+    {
+      "name": "FIG-004_automated_test_execution.svg",
+      "caption": "Observed automated test outcomes by test class. Passing tests do not establish code coverage, complete security, or real-world repair accuracy.",
+      "source": "results/raw/test_execution.json",
+      "sha256": "ffb80ea377d458a27d56317b7e8c7dd00f5e3a9c93b7156ba768447f1e1ad49b"
+    },
+    {
+      "name": "FIG-005_behavioural_controls.svg",
+      "caption": "Regression tests alone can miss incorrect repairs. Controlled synthetic experiment.",
+      "source": "results/raw/EXP-004.json",
+      "sha256": "012a97607042b05884aaf90a88e60654bf99593f0a984a10a2091d83e8e2e1b5"
+    },
+    {
+      "name": "FIG-006_verified_model_repair.svg",
+      "caption": "Behavioural verification of a recovered model repair. Controlled synthetic experiment.",
+      "source": "results/raw/EXP-010_20261207T044823830135Z.json",
+      "sha256": "8bc8201655e5c1b47c516eb58d9d5a8d67eeb2a64a32b5f0bd2f230f4c340bfd"
+    },
+    {
+      "name": "FIG-007_verification_latency.svg",
+      "caption": "Recorded Docker verification latency for EXP-010. Single observation per condition.",
+      "source": "results/raw/EXP-010_20261207T044823830135Z.json",
+      "sha256": "83ebdc57b5628f9aa1ecdbe699c5830d5b8e3c283afe242bee7182d204624077"
+    }
+  ],
+  "public_trace_files": [
+    "EXP-006_20261206T190146333627Z.jsonl",
+    "EXP-006_20261206T190641747069Z.jsonl",
+    "EXP-006_20261206T193409849252Z.jsonl",
+    "EXP-006_20261206T195259654906Z.jsonl",
+    "EXP-007_20261206T205041935707Z.jsonl",
+    "EXP-008_20261206T225125923256Z.jsonl"
+  ]
+}

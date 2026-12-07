@@ -1,0 +1,63 @@
+{
+  "experiment_id": "EXP-010",
+  "timestamp_utc": "2026-12-07T04:48:23.830135+00:00",
+  "mode": "offline_replay_of_live_model_output",
+  "dataset_type": "synthetic_controlled_repair",
+  "case_id": "SYNTHETIC-002",
+  "generation_model": "Qwen/Qwen3.5-4B",
+  "source_experiment": "EXP-008_20261206T225125923256Z.json",
+  "recovery_experiment": "EXP-009_20261207T042852124404Z.json",
+  "contract_fingerprint": "73a994be48302019dc84a321c0e7012c52971c8dad5e94bf6d24b93bbfa02786",
+  "approval_id": "3b7fadc8799e3c8dfc20797a4bdfa2eabfe799edf3f4dc169f979b278145e7b9",
+  "human_approved": true,
+  "original_sha256": "05111d0c5544558d44c6ce74e7a650c81c8e4ebac53ef71679227ce54fa34d26",
+  "candidate_sha256": "1538eb33c544b4c742c54da931f838e222c4fcd344a0a11a0fe81392c4a2dcc2",
+  "candidate_artifact_sha256": "b8a2fb6b42e81d9a43d681e912c91593f473c8dda7b9bf3fad8973bfd69bfe96",
+  "baseline": {
+    "case_id": "SYNTHETIC-002",
+    "contract_fingerprint": "73a994be48302019dc84a321c0e7012c52971c8dad5e94bf6d24b93bbfa02786",
+    "regression": {
+      "passed": false,
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<stdin>\", line 37, in <module>\nAssertionError\n",
+      "elapsed_seconds": 1.0040961999984575,
+      "timed_out": false
+    },
+    "independent": {
+      "passed": false,
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<stdin>\", line 38, in <module>\nAssertionError\n",
+      "elapsed_seconds": 0.6919799000024796,
+      "timed_out": false
+    },
+    "accepted": false
+  },
+  "repaired": {
+    "case_id": "SYNTHETIC-002",
+    "contract_fingerprint": "73a994be48302019dc84a321c0e7012c52971c8dad5e94bf6d24b93bbfa02786",
+    "regression": {
+      "passed": true,
+      "returncode": 0,
+      "stdout": "[verification marker]\n",
+      "stderr": "",
+      "elapsed_seconds": 0.7309097999968799,
+      "timed_out": false
+    },
+    "independent": {
+      "passed": true,
+      "returncode": 0,
+      "stdout": "[verification marker]\n",
+      "stderr": "",
+      "elapsed_seconds": 0.6539252000002307,
+      "timed_out": false
+    },
+    "accepted": true
+  },
+  "source_unchanged": true,
+  "diff": "--- original/orders.py\n+++ candidate/orders.py\n@@ -1,7 +1,7 @@\n def order_total(items):\r\n     total = 0\r\n     for price, quantity in items:\r\n-        total += price\r\n+        total += price * quantity\r\n     return total\r\n \r\n \r\n",
+  "new_inference_calls": 0,
+  "additional_inference_cost_usd": 0,
+  "status": "verified"
+}

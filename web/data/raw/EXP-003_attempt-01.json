@@ -1,0 +1,33 @@
+{
+  "experiment_id": "EXP-003",
+  "dataset_type": "synthetic_smoke_test",
+  "timestamp_utc": "2026-12-06T13:37:05.909386+00:00",
+  "model": "Qwen/Qwen3.5-4B",
+  "status": "failed",
+  "actual_cost_usd": null,
+  "error_type": "JSONDecodeError",
+  "generation": [
+    {
+      "text": "{\n  \"diagnosis\": \"The percentage function divides value by total, but documentation states it should return 0-100 range.\",\n  \"evidence_ids\": [\"E1\", \"E2\"],\n  \"edits\": [\n    {\n      \"original\": \"def percentage(value, value, total):\\n    return value / total\\n\",\n      \"replacement\": \"def percentage(value, total):\\n    return (value / total) * 100\\n\"\n    }\n  ],\n  \"risks\": [],\n  \"abstain\": false\n}\n\n\n\n{\n  \"diagnosis\": \"The percentage function divides value by total, but documentation states it should return 0-100 range.\",\n  \"evidence_ids\": [\"E1\", \"E2\"],\n  \"edits\": [\n    {\n      \"path\": \"calculator.py\",\n      \"original\": \"def percentage(value, total):\\n    return value / total\\n\",\n      \"replacement\": \"def percentage(value, total):\\n    return (value / total) * 100\\n\"\n    }\n  ],\n  \"risks\": [],\n  \"abstain\": false\n}",
+      "model": "Qwen/Qwen3.5-4B",
+      "elapsed_seconds": 4.553426600003149,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 425,
+        "completion_tokens": 267,
+        "total_tokens": 692,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        },
+        "credits_charged": 54,
+        "rate_book_version": "2026-12-03-production-bootstrap-v70",
+        "credits_charged_decimal": "54.000000"
+      },
+      "ttft_ms": 380.3054109994264,
+      "tpot_ms": 10.421067153558052
+    }
+  ]
+}

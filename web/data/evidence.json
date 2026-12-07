@@ -1,0 +1,1196 @@
+[
+  {
+    "experiment_id": "EXP-002",
+    "timestamp_utc": "2026-12-06T12:10:41.819183+00:00",
+    "dataset_type": "synthetic_smoke_test",
+    "sdk_version": "0.11.6",
+    "embedding_model": "BAAI/bge-m3",
+    "reranker_model": "Qwen/Qwen3-Reranker-0.6B",
+    "query": "Prevent division by zero in a Python function",
+    "expected_relevant_document": "CASE-A",
+    "candidate_order": [
+      "CASE-A",
+      "CASE-B",
+      "CASE-C"
+    ],
+    "embedding_dimension": 1024,
+    "semantic_ranking": [
+      {
+        "document_id": "CASE-A",
+        "text": "def divide(a, b): return a / b # Raises ZeroDivisionError when b is zero",
+        "similarity": 0.6193876250690372
+      },
+      {
+        "document_id": "CASE-C",
+        "text": "def sort_values(values): return sorted(values)",
+        "similarity": 0.4228106759316356
+      },
+      {
+        "document_id": "CASE-B",
+        "text": "def greet(name): return 'Hello ' + name",
+        "similarity": 0.4085916550738289
+      }
+    ],
+    "reranking": [
+      {
+        "item_id": "item-0",
+        "score": 0.9564578533172607,
+        "rank": 0
+      },
+      {
+        "item_id": "item-1",
+        "score": 0.003955117892473936,
+        "rank": 1
+      },
+      {
+        "item_id": "item-2",
+        "score": 0.00024669713457114995,
+        "rank": 2
+      }
+    ],
+    "metrics": [
+      {
+        "operation": "encode",
+        "model": "BAAI/bge-m3",
+        "elapsed_seconds": 1.5019182999967597,
+        "item_count": 3
+      },
+      {
+        "operation": "encode",
+        "model": "BAAI/bge-m3",
+        "elapsed_seconds": 0.42124679998960346,
+        "item_count": 1
+      },
+      {
+        "operation": "rerank",
+        "model": "Qwen/Qwen3-Reranker-0.6B",
+        "elapsed_seconds": 0.38561029999982566,
+        "item_count": 3
+      }
+    ],
+    "actual_cost_usd": null,
+    "cost_status": "pending_console_verification",
+    "_filename": "EXP-002.json"
+  },
+  {
+    "experiment_id": "EXP-003",
+    "dataset_type": "synthetic_smoke_test",
+    "timestamp_utc": "2026-12-06T13:37:05.909386+00:00",
+    "model": "Qwen/Qwen3.5-4B",
+    "status": "failed",
+    "actual_cost_usd": null,
+    "error_type": "JSONDecodeError",
+    "generation": [
+      {
+        "text": "{\n  \"diagnosis\": \"The percentage function divides value by total, but documentation states it should return 0-100 range.\",\n  \"evidence_ids\": [\"E1\", \"E2\"],\n  \"edits\": [\n    {\n      \"original\": \"def percentage(value, value, total):\\n    return value / total\\n\",\n      \"replacement\": \"def percentage(value, total):\\n    return (value / total) * 100\\n\"\n    }\n  ],\n  \"risks\": [],\n  \"abstain\": false\n}\n\n\n\n{\n  \"diagnosis\": \"The percentage function divides value by total, but documentation states it should return 0-100 range.\",\n  \"evidence_ids\": [\"E1\", \"E2\"],\n  \"edits\": [\n    {\n      \"path\": \"calculator.py\",\n      \"original\": \"def percentage(value, total):\\n    return value / total\\n\",\n      \"replacement\": \"def percentage(value, total):\\n    return (value / total) * 100\\n\"\n    }\n  ],\n  \"risks\": [],\n  \"abstain\": false\n}",
+        "model": "Qwen/Qwen3.5-4B",
+        "elapsed_seconds": 4.553426600003149,
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 425,
+          "completion_tokens": 267,
+          "total_tokens": 692,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1
+          },
+          "credits_charged": 54,
+          "rate_book_version": "2026-12-03-production-bootstrap-v70",
+          "credits_charged_decimal": "54.000000"
+        },
+        "ttft_ms": 380.3054109994264,
+        "tpot_ms": 10.421067153558052
+      }
+    ],
+    "_filename": "EXP-003.json"
+  },
+  {
+    "experiment_id": "EXP-003",
+    "dataset_type": "synthetic_smoke_test",
+    "timestamp_utc": "2026-12-06T13:37:05.909386+00:00",
+    "model": "Qwen/Qwen3.5-4B",
+    "status": "failed",
+    "actual_cost_usd": null,
+    "error_type": "JSONDecodeError",
+    "generation": [
+      {
+        "text": "{\n  \"diagnosis\": \"The percentage function divides value by total, but documentation states it should return 0-100 range.\",\n  \"evidence_ids\": [\"E1\", \"E2\"],\n  \"edits\": [\n    {\n      \"original\": \"def percentage(value, value, total):\\n    return value / total\\n\",\n      \"replacement\": \"def percentage(value, total):\\n    return (value / total) * 100\\n\"\n    }\n  ],\n  \"risks\": [],\n  \"abstain\": false\n}\n\n\n\n{\n  \"diagnosis\": \"The percentage function divides value by total, but documentation states it should return 0-100 range.\",\n  \"evidence_ids\": [\"E1\", \"E2\"],\n  \"edits\": [\n    {\n      \"path\": \"calculator.py\",\n      \"original\": \"def percentage(value, total):\\n    return value / total\\n\",\n      \"replacement\": \"def percentage(value, total):\\n    return (value / total) * 100\\n\"\n    }\n  ],\n  \"risks\": [],\n  \"abstain\": false\n}",
+        "model": "Qwen/Qwen3.5-4B",
+        "elapsed_seconds": 4.553426600003149,
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 425,
+          "completion_tokens": 267,
+          "total_tokens": 692,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1
+          },
+          "credits_charged": 54,
+          "rate_book_version": "2026-12-03-production-bootstrap-v70",
+          "credits_charged_decimal": "54.000000"
+        },
+        "ttft_ms": 380.3054109994264,
+        "tpot_ms": 10.421067153558052
+      }
+    ],
+    "_filename": "EXP-003_attempt-01.json"
+  },
+  {
+    "experiment_id": "EXP-003",
+    "dataset_type": "synthetic_smoke_test",
+    "timestamp_utc": "2026-12-06T15:32:13.189015+00:00",
+    "model": "Qwen/Qwen3.5-4B",
+    "status": "proposal_validated",
+    "attempt": 2,
+    "structured_generation": true,
+    "actual_cost_usd": null,
+    "proposal": {
+      "diagnosis": "percentage function returns value/total instead of scaled percentage",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "edits": [
+        {
+          "path": "calculator.py",
+          "original": "def percentage(value, value, total):\", ",
+          "replacement": "def percentage(value, total):\", "
+        },
+        {
+          "path": "calculator.py",
+          "original": "return value / total",
+          "replacement": "return (value / total) * 100"
+        }
+      ],
+      "risks": [],
+      "abstain": false
+    },
+    "generation": [
+      {
+        "text": "{ \"diagnosis\": \"percentage function returns value/total instead of scaled percentage\", \"evidence_ids\": [\"E1\", \"E2\"], \"edits\": [ { \"path\": \"calculator.py\", \"original\": \"def percentage(value, value, total):\\\", \" ,\"replacement\": \"def percentage(value, total):\\\", \" },{\"path\": \"calculator.py\", \"original\": \"return value / total\", \"replacement\": \"return (value / total) * 100\" } ], \"risks\": [], \"abstain\": false }",
+        "model": "Qwen/Qwen3.5-4B",
+        "elapsed_seconds": 184.32440390001284,
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 425,
+          "completion_tokens": 118,
+          "total_tokens": 543,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "credits_charged": 31,
+          "rate_book_version": "2026-12-03-production-bootstrap-v70",
+          "credits_charged_decimal": "31.000000"
+        },
+        "ttft_ms": 9953.575242999988,
+        "tpot_ms": 50.99663711016949
+      }
+    ],
+    "_filename": "EXP-003_attempt-02.json"
+  },
+  {
+    "experiment_id": "EXP-004",
+    "dataset_type": "synthetic_controlled_experiment",
+    "timestamp_utc": "2026-12-06T18:42:41.243784+00:00",
+    "execution_image": "python:3.12-alpine",
+    "contract_fingerprint": "48e702e214918e29b4a74b1cd04e31ec6a2c1af3f9e9fefa51c17986ee22214c",
+    "candidates": [
+      {
+        "case_id": "SYNTHETIC-001",
+        "contract_fingerprint": "48e702e214918e29b4a74b1cd04e31ec6a2c1af3f9e9fefa51c17986ee22214c",
+        "regression": {
+          "passed": false,
+          "returncode": 1,
+          "stdout": "",
+          "stderr": "Traceback (most recent call last):\n  File \"<stdin>\", line 6, in <module>\nAssertionError\n",
+          "elapsed_seconds": 3.92975720000004,
+          "timed_out": false
+        },
+        "independent": {
+          "passed": false,
+          "returncode": 1,
+          "stdout": "",
+          "stderr": "Traceback (most recent call last):\n  File \"<stdin>\", line 6, in <module>\nAssertionError\n",
+          "elapsed_seconds": 3.172510500000044,
+          "timed_out": false
+        },
+        "accepted": false,
+        "candidate": "original_defect",
+        "candidate_origin": "human_defined_control",
+        "baseline_accepted": false
+      },
+      {
+        "case_id": "SYNTHETIC-001",
+        "contract_fingerprint": "48e702e214918e29b4a74b1cd04e31ec6a2c1af3f9e9fefa51c17986ee22214c",
+        "regression": {
+          "passed": true,
+          "returncode": 0,
+          "stdout": "[verification marker]\n",
+          "stderr": "",
+          "elapsed_seconds": 3.268638799999735,
+          "timed_out": false
+        },
+        "independent": {
+          "passed": false,
+          "returncode": 1,
+          "stdout": "",
+          "stderr": "Traceback (most recent call last):\n  File \"<stdin>\", line 6, in <module>\nAssertionError\n",
+          "elapsed_seconds": 2.5442769999999655,
+          "timed_out": false
+        },
+        "accepted": false,
+        "candidate": "hardcoded_repair",
+        "candidate_origin": "human_defined_control",
+        "baseline_accepted": true
+      },
+      {
+        "case_id": "SYNTHETIC-001",
+        "contract_fingerprint": "48e702e214918e29b4a74b1cd04e31ec6a2c1af3f9e9fefa51c17986ee22214c",
+        "regression": {
+          "passed": true,
+          "returncode": 0,
+          "stdout": "[verification marker]\n",
+          "stderr": "",
+          "elapsed_seconds": 2.441602999999759,
+          "timed_out": false
+        },
+        "independent": {
+          "passed": true,
+          "returncode": 0,
+          "stdout": "[verification marker]\n",
+          "stderr": "",
+          "elapsed_seconds": 3.265327099999922,
+          "timed_out": false
+        },
+        "accepted": true,
+        "candidate": "general_repair",
+        "candidate_origin": "human_defined_control",
+        "baseline_accepted": true
+      }
+    ],
+    "_filename": "EXP-004.json"
+  },
+  {
+    "experiment_id": "EXP-004",
+    "dataset_type": "synthetic_controlled_experiment",
+    "timestamp_utc": "2026-12-06T18:15:30.107137+00:00",
+    "execution_image": "python:3.12-alpine",
+    "contract_fingerprint": "48e702e214918e29b4a74b1cd04e31ec6a2c1af3f9e9fefa51c17986ee22214c",
+    "candidates": [
+      {
+        "case_id": "SYNTHETIC-001",
+        "contract_fingerprint": "48e702e214918e29b4a74b1cd04e31ec6a2c1af3f9e9fefa51c17986ee22214c",
+        "regression": {
+          "passed": false,
+          "returncode": 1,
+          "stdout": "",
+          "stderr": "failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.\n",
+          "elapsed_seconds": 1.8923283999997693,
+          "timed_out": false
+        },
+        "independent": {
+          "passed": false,
+          "returncode": 1,
+          "stdout": "",
+          "stderr": "failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.\n",
+          "elapsed_seconds": 0.3546443000000181,
+          "timed_out": false
+        },
+        "accepted": false,
+        "candidate": "original_defect",
+        "candidate_origin": "human_defined_control",
+        "baseline_accepted": false
+      },
+      {
+        "case_id": "SYNTHETIC-001",
+        "contract_fingerprint": "48e702e214918e29b4a74b1cd04e31ec6a2c1af3f9e9fefa51c17986ee22214c",
+        "regression": {
+          "passed": false,
+          "returncode": 1,
+          "stdout": "",
+          "stderr": "failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.\n",
+          "elapsed_seconds": 0.4572732999999971,
+          "timed_out": false
+        },
+        "independent": {
+          "passed": false,
+          "returncode": 1,
+          "stdout": "",
+          "stderr": "failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.\n",
+          "elapsed_seconds": 0.3525422000002436,
+          "timed_out": false
+        },
+        "accepted": false,
+        "candidate": "hardcoded_repair",
+        "candidate_origin": "human_defined_control",
+        "baseline_accepted": false
+      },
+      {
+        "case_id": "SYNTHETIC-001",
+        "contract_fingerprint": "48e702e214918e29b4a74b1cd04e31ec6a2c1af3f9e9fefa51c17986ee22214c",
+        "regression": {
+          "passed": false,
+          "returncode": 1,
+          "stdout": "",
+          "stderr": "failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.\n",
+          "elapsed_seconds": 0.3344114000001355,
+          "timed_out": false
+        },
+        "independent": {
+          "passed": false,
+          "returncode": 1,
+          "stdout": "",
+          "stderr": "failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.\n",
+          "elapsed_seconds": 0.4268414000002849,
+          "timed_out": false
+        },
+        "accepted": false,
+        "candidate": "general_repair",
+        "candidate_origin": "human_defined_control",
+        "baseline_accepted": false
+      }
+    ],
+    "_filename": "EXP-004_previous_20261206_192909.json"
+  },
+  {
+    "experiment_id": "EXP-004",
+    "dataset_type": "synthetic_controlled_experiment",
+    "timestamp_utc": "2026-12-06T18:29:10.680281+00:00",
+    "execution_image": "python:3.12-alpine",
+    "contract_fingerprint": "48e702e214918e29b4a74b1cd04e31ec6a2c1af3f9e9fefa51c17986ee22214c",
+    "candidates": [
+      {
+        "case_id": "SYNTHETIC-001",
+        "contract_fingerprint": "48e702e214918e29b4a74b1cd04e31ec6a2c1af3f9e9fefa51c17986ee22214c",
+        "regression": {
+          "passed": false,
+          "returncode": 1,
+          "stdout": "",
+          "stderr": "Traceback (most recent call last):\n  File \"<stdin>\", line 6, in <module>\nAssertionError\n",
+          "elapsed_seconds": 1.2660417000001871,
+          "timed_out": false
+        },
+        "independent": {
+          "passed": false,
+          "returncode": 1,
+          "stdout": "",
+          "stderr": "Traceback (most recent call last):\n  File \"<stdin>\", line 6, in <module>\nAssertionError\n",
+          "elapsed_seconds": 3.156502400000136,
+          "timed_out": false
+        },
+        "accepted": false,
+        "candidate": "original_defect",
+        "candidate_origin": "human_defined_control",
+        "baseline_accepted": false
+      },
+      {
+        "case_id": "SYNTHETIC-001",
+        "contract_fingerprint": "48e702e214918e29b4a74b1cd04e31ec6a2c1af3f9e9fefa51c17986ee22214c",
+        "regression": {
+          "passed": true,
+          "returncode": 0,
+          "stdout": "[verification marker]\n",
+          "stderr": "",
+          "elapsed_seconds": 2.314366499999778,
+          "timed_out": false
+        },
+        "independent": {
+          "passed": false,
+          "returncode": 1,
+          "stdout": "",
+          "stderr": "Traceback (most recent call last):\n  File \"<stdin>\", line 6, in <module>\nAssertionError\n",
+          "elapsed_seconds": 2.2766225000000304,
+          "timed_out": false
+        },
+        "accepted": false,
+        "candidate": "hardcoded_repair",
+        "candidate_origin": "human_defined_control",
+        "baseline_accepted": true
+      },
+      {
+        "case_id": "SYNTHETIC-001",
+        "contract_fingerprint": "48e702e214918e29b4a74b1cd04e31ec6a2c1af3f9e9fefa51c17986ee22214c",
+        "regression": {
+          "passed": true,
+          "returncode": 0,
+          "stdout": "[verification marker]\n",
+          "stderr": "",
+          "elapsed_seconds": 2.6439917999996396,
+          "timed_out": false
+        },
+        "independent": {
+          "passed": true,
+          "returncode": 0,
+          "stdout": "[verification marker]\n",
+          "stderr": "",
+          "elapsed_seconds": 2.0799771000001783,
+          "timed_out": false
+        },
+        "accepted": true,
+        "candidate": "general_repair",
+        "candidate_origin": "human_defined_control",
+        "baseline_accepted": true
+      }
+    ],
+    "_filename": "EXP-004_previous_20261206_194238.json"
+  },
+  {
+    "experiment_id": "EXP-005",
+    "dataset_type": "synthetic_live_response_replay",
+    "timestamp_utc": "2026-12-06T18:15:36.795005+00:00",
+    "source_experiment": "results\\raw\\EXP-003_attempt-02.json",
+    "source_sha256": "d8baeb0cd37aeb21b3a36ab125a08a39204ad673bd88d23606840787b2e2b0e9",
+    "additional_api_calls": 0,
+    "status": "preparation_rejected",
+    "schema_validated": true,
+    "error_type": "PatchRejected",
+    "reason": "Expected one matching anchor; found 0.",
+    "source_unchanged": true,
+    "anchor_counts": [
+      {
+        "path": "calculator.py",
+        "original": "def percentage(value, value, total):\", ",
+        "occurrences": 0
+      },
+      {
+        "path": "calculator.py",
+        "original": "return value / total",
+        "occurrences": 1
+      }
+    ],
+    "_filename": "EXP-005.json"
+  },
+  {
+    "timestamp_utc": "2026-12-06T19:01:46.367626+00:00",
+    "case_id": "SYNTHETIC-002",
+    "issue": "The order_total function calculates the wrong total when an item has a quantity greater than one. It must calculate the sum of each item's unit price multiplied by its quantity. Empty orders must return zero. Preserve the other functions.",
+    "allowed_file": "orders.py",
+    "contract_fingerprint": "73a994be48302019dc84a321c0e7012c52971c8dad5e94bf6d24b93bbfa02786",
+    "original_sha256": "05111d0c5544558d44c6ce74e7a650c81c8e4ebac53ef71679227ce54fa34d26",
+    "max_attempts": 2,
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "proposal_rejected",
+        "reason": "Expecting property name enclosed in double quotes: line 4 column 3 (char 133)"
+      },
+      {
+        "attempt": 2,
+        "status": "proposal_rejected",
+        "reason": "Expecting property name enclosed in double quotes: line 4 column 3 (char 117)"
+      }
+    ],
+    "status": "attempt_limit_reached",
+    "retrieved_evidence": [
+      {
+        "chunk_id": "orders.py:order_total:1-5",
+        "path": "orders.py",
+        "symbol": "order_total",
+        "kind": "FunctionDef",
+        "start_line": 1,
+        "end_line": 5,
+        "text": "def order_total(items):\n    total = 0\n    for price, quantity in items:\n        total += price\n    return total",
+        "semantic_similarity": 0.7878746465544829,
+        "reranker_score": 0.9998912215232849,
+        "reranker_rank": 0,
+        "id": "E1"
+      },
+      {
+        "chunk_id": "orders.py:item_count:8-9",
+        "path": "orders.py",
+        "symbol": "item_count",
+        "kind": "FunctionDef",
+        "start_line": 8,
+        "end_line": 9,
+        "text": "def item_count(items):\n    return sum(quantity for _, quantity in items)",
+        "semantic_similarity": 0.6823717736428552,
+        "reranker_score": 0.6544191241264343,
+        "reranker_rank": 1,
+        "id": "E2"
+      },
+      {
+        "chunk_id": "orders.py:is_empty:16-17",
+        "path": "orders.py",
+        "symbol": "is_empty",
+        "kind": "FunctionDef",
+        "start_line": 16,
+        "end_line": 17,
+        "text": "def is_empty(items):\n    return len(items) == 0",
+        "semantic_similarity": 0.5828108634905627,
+        "reranker_score": 0.15977968275547028,
+        "reranker_rank": 2,
+        "id": "E3"
+      },
+      {
+        "chunk_id": "orders.py:format_total:12-13",
+        "path": "orders.py",
+        "symbol": "format_total",
+        "kind": "FunctionDef",
+        "start_line": 12,
+        "end_line": 13,
+        "text": "def format_total(total):\n    return f\"${total:.2f}\"",
+        "semantic_similarity": 0.6595634548028678,
+        "reranker_score": 0.04763678461313248,
+        "reranker_rank": 3,
+        "id": "E4"
+      }
+    ],
+    "source_unchanged": true,
+    "experiment_id": "EXP-006",
+    "dataset_type": "synthetic_integrated_live_repair",
+    "retrieval_metrics": [
+      {
+        "operation": "encode",
+        "model": "BAAI/bge-m3",
+        "elapsed_seconds": 1.3809345999998186,
+        "item_count": 4
+      },
+      {
+        "operation": "encode",
+        "model": "BAAI/bge-m3",
+        "elapsed_seconds": 0.3933000999995784,
+        "item_count": 1
+      },
+      {
+        "operation": "rerank",
+        "model": "Qwen/Qwen3-Reranker-0.6B",
+        "elapsed_seconds": 0.4738373000000138,
+        "item_count": 4
+      }
+    ],
+    "generation_model": "Qwen/Qwen3.5-4B",
+    "generation_call_count": 2,
+    "actual_cost_usd": null,
+    "_filename": "EXP-006_20261206T190146333627Z.json"
+  },
+  {
+    "timestamp_utc": "2026-12-06T19:06:41.754689+00:00",
+    "case_id": "SYNTHETIC-002",
+    "issue": "The order_total function calculates the wrong total when an item has a quantity greater than one. It must calculate the sum of each item's unit price multiplied by its quantity. Empty orders must return zero. Preserve the other functions.",
+    "allowed_file": "orders.py",
+    "contract_fingerprint": "73a994be48302019dc84a321c0e7012c52971c8dad5e94bf6d24b93bbfa02786",
+    "original_sha256": "05111d0c5544558d44c6ce74e7a650c81c8e4ebac53ef71679227ce54fa34d26",
+    "max_attempts": 2,
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "proposal_rejected",
+        "reason": "Extra data: line 12 column 1 (char 478)"
+      },
+      {
+        "attempt": 2,
+        "status": "proposal_rejected",
+        "reason": "Expecting property name enclosed in double quotes: line 8 column 7 (char 228)"
+      }
+    ],
+    "status": "attempt_limit_reached",
+    "retrieved_evidence": [
+      {
+        "chunk_id": "orders.py:order_total:1-5",
+        "path": "orders.py",
+        "symbol": "order_total",
+        "kind": "FunctionDef",
+        "start_line": 1,
+        "end_line": 5,
+        "text": "def order_total(items):\n    total = 0\n    for price, quantity in items:\n        total += price\n    return total",
+        "semantic_similarity": 0.7878746465544829,
+        "reranker_score": 0.9998912215232849,
+        "reranker_rank": 0,
+        "id": "E1"
+      },
+      {
+        "chunk_id": "orders.py:item_count:8-9",
+        "path": "orders.py",
+        "symbol": "item_count",
+        "kind": "FunctionDef",
+        "start_line": 8,
+        "end_line": 9,
+        "text": "def item_count(items):\n    return sum(quantity for _, quantity in items)",
+        "semantic_similarity": 0.6823717736428552,
+        "reranker_score": 0.6544191241264343,
+        "reranker_rank": 1,
+        "id": "E2"
+      },
+      {
+        "chunk_id": "orders.py:is_empty:16-17",
+        "path": "orders.py",
+        "symbol": "is_empty",
+        "kind": "FunctionDef",
+        "start_line": 16,
+        "end_line": 17,
+        "text": "def is_empty(items):\n    return len(items) == 0",
+        "semantic_similarity": 0.5828108634905627,
+        "reranker_score": 0.15977968275547028,
+        "reranker_rank": 2,
+        "id": "E3"
+      },
+      {
+        "chunk_id": "orders.py:format_total:12-13",
+        "path": "orders.py",
+        "symbol": "format_total",
+        "kind": "FunctionDef",
+        "start_line": 12,
+        "end_line": 13,
+        "text": "def format_total(total):\n    return f\"${total:.2f}\"",
+        "semantic_similarity": 0.6595634548028678,
+        "reranker_score": 0.04763678461313248,
+        "reranker_rank": 3,
+        "id": "E4"
+      }
+    ],
+    "source_unchanged": true,
+    "experiment_id": "EXP-006",
+    "dataset_type": "synthetic_integrated_live_repair",
+    "retrieval_metrics": [
+      {
+        "operation": "encode",
+        "model": "BAAI/bge-m3",
+        "elapsed_seconds": 1.9306679999999687,
+        "item_count": 4
+      },
+      {
+        "operation": "encode",
+        "model": "BAAI/bge-m3",
+        "elapsed_seconds": 0.34311669999988226,
+        "item_count": 1
+      },
+      {
+        "operation": "rerank",
+        "model": "Qwen/Qwen3-Reranker-0.6B",
+        "elapsed_seconds": 0.3692230999995445,
+        "item_count": 4
+      }
+    ],
+    "generation_model": "Qwen/Qwen3.5-4B",
+    "generation_call_count": 2,
+    "actual_cost_usd": null,
+    "_filename": "EXP-006_20261206T190641747069Z.json"
+  },
+  {
+    "timestamp_utc": "2026-12-06T19:34:09.863288+00:00",
+    "case_id": "SYNTHETIC-002",
+    "issue": "The order_total function calculates the wrong total when an item has a quantity greater than one. It must calculate the sum of each item's unit price multiplied by its quantity. Empty orders must return zero. Preserve the other functions.",
+    "allowed_file": "orders.py",
+    "contract_fingerprint": "73a994be48302019dc84a321c0e7012c52971c8dad5e94bf6d24b93bbfa02786",
+    "original_sha256": "05111d0c5544558d44c6ce74e7a650c81c8e4ebac53ef71679227ce54fa34d26",
+    "max_attempts": 2,
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "proposal_rejected",
+        "reason": "Invalid code replacement."
+      },
+      {
+        "attempt": 2,
+        "status": "proposal_rejected",
+        "reason": "Invalid code replacement."
+      }
+    ],
+    "status": "attempt_limit_reached",
+    "retrieved_evidence": [
+      {
+        "chunk_id": "orders.py:order_total:1-5",
+        "path": "orders.py",
+        "symbol": "order_total",
+        "kind": "FunctionDef",
+        "start_line": 1,
+        "end_line": 5,
+        "text": "def order_total(items):\n    total = 0\n    for price, quantity in items:\n        total += price\n    return total",
+        "semantic_similarity": 0.7878746465544829,
+        "reranker_score": 0.9998912215232849,
+        "reranker_rank": 0,
+        "id": "E1"
+      },
+      {
+        "chunk_id": "orders.py:item_count:8-9",
+        "path": "orders.py",
+        "symbol": "item_count",
+        "kind": "FunctionDef",
+        "start_line": 8,
+        "end_line": 9,
+        "text": "def item_count(items):\n    return sum(quantity for _, quantity in items)",
+        "semantic_similarity": 0.6823717736428552,
+        "reranker_score": 0.6544191241264343,
+        "reranker_rank": 1,
+        "id": "E2"
+      },
+      {
+        "chunk_id": "orders.py:is_empty:16-17",
+        "path": "orders.py",
+        "symbol": "is_empty",
+        "kind": "FunctionDef",
+        "start_line": 16,
+        "end_line": 17,
+        "text": "def is_empty(items):\n    return len(items) == 0",
+        "semantic_similarity": 0.5828108634905627,
+        "reranker_score": 0.15977968275547028,
+        "reranker_rank": 2,
+        "id": "E3"
+      },
+      {
+        "chunk_id": "orders.py:format_total:12-13",
+        "path": "orders.py",
+        "symbol": "format_total",
+        "kind": "FunctionDef",
+        "start_line": 12,
+        "end_line": 13,
+        "text": "def format_total(total):\n    return f\"${total:.2f}\"",
+        "semantic_similarity": 0.6595634548028678,
+        "reranker_score": 0.04763678461313248,
+        "reranker_rank": 3,
+        "id": "E4"
+      }
+    ],
+    "source_unchanged": true,
+    "experiment_id": "EXP-006",
+    "dataset_type": "synthetic_integrated_live_repair",
+    "retrieval_metrics": [
+      {
+        "operation": "encode",
+        "model": "BAAI/bge-m3",
+        "elapsed_seconds": 1.1739047999999457,
+        "item_count": 4
+      },
+      {
+        "operation": "encode",
+        "model": "BAAI/bge-m3",
+        "elapsed_seconds": 0.4217329000002792,
+        "item_count": 1
+      },
+      {
+        "operation": "rerank",
+        "model": "Qwen/Qwen3-Reranker-0.6B",
+        "elapsed_seconds": 0.4913875000002008,
+        "item_count": 4
+      }
+    ],
+    "generation_model": "Qwen/Qwen3.5-4B",
+    "generation_call_count": 2,
+    "generation_metrics": [
+      {
+        "text": "{ \"diagnosis\": \"order_total function ignores quantity\", \"evidence_ids\": [\"E1\"], \"edits\": [ { \"path\": \"orders.py\", \"original\": \"def order_total(items):\\\", \" ,\"replacement\": \"def order_total(items):\\\", \" }] , \"risks\": [], \"abstain\": false }",
+        "model": "Qwen/Qwen3.5-4B",
+        "elapsed_seconds": 176.42917249999937,
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 1007,
+          "completion_tokens": 73,
+          "total_tokens": 1080,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "credits_charged": 42,
+          "rate_book_version": "2026-12-03-production-bootstrap-v70",
+          "credits_charged_decimal": "42.000000"
+        },
+        "ttft_ms": 13876.018068999998,
+        "tpot_ms": 44.61622279452055
+      },
+      {
+        "text": "{ \"diagnosis\": \"order_total function ignores quantity\", \"evidence_ids\": [\"E1\"], \"edits\": [ { \"path\": \"orders.py\", \"original\": \"def order_total(items):\\\\\\\", \" ,\"replacement\": \"def order_total(items):\\\\\\\", \" },{\"path\": \"orders.py\", \"original\": \"def order_total(items):\\\\\\\", \" ,\"replacement\": \"def order_example\" }, { \"path\": \"orders.py\", \"original\": \"def order_total(items):\\\\\\\", \" ,\"replacement\": \"def order_total(items):\\\\\" } ], \"risks\": [], \"abstain\": false }",
+        "model": "Qwen/Qwen3.5-4B",
+        "elapsed_seconds": 7.351759500000298,
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 1017,
+          "completion_tokens": 135,
+          "total_tokens": 1152,
+          "prompt_tokens_details": {
+            "cached_tokens": 960
+          },
+          "credits_charged": 52,
+          "rate_book_version": "2026-12-03-production-bootstrap-v70",
+          "credits_charged_decimal": "52.000000"
+        },
+        "ttft_ms": 97.69865199999117,
+        "tpot_ms": 49.110620940740745
+      }
+    ],
+    "generation_grammar_enabled": true,
+    "generation_seed": 42,
+    "generation_temperature": 0.1,
+    "actual_cost_usd": null,
+    "_filename": "EXP-006_20261206T193409849252Z.json"
+  },
+  {
+    "timestamp_utc": "2026-12-06T19:52:59.668340+00:00",
+    "case_id": "SYNTHETIC-002",
+    "issue": "The order_total function calculates the wrong total when an item has a quantity greater than one. It must calculate the sum of each item's unit price multiplied by its quantity. Empty orders must return zero. Preserve the other functions.",
+    "allowed_file": "orders.py",
+    "contract_fingerprint": "73a994be48302019dc84a321c0e7012c52971c8dad5e94bf6d24b93bbfa02786",
+    "original_sha256": "05111d0c5544558d44c6ce74e7a650c81c8e4ebac53ef71679227ce54fa34d26",
+    "max_attempts": 2,
+    "attempts": [],
+    "status": "execution_error",
+    "error_type": "SIEConnectionError",
+    "error": "Failed to connect to https://api.superlinked.com: _ssl.c:993: The handshake operation timed out",
+    "source_unchanged": true,
+    "experiment_id": "EXP-006",
+    "dataset_type": "synthetic_integrated_live_repair",
+    "retrieval_metrics": [],
+    "generation_model": "Qwen/Qwen3.5-4B",
+    "generation_call_count": 0,
+    "generation_metrics": [],
+    "generation_grammar_enabled": true,
+    "generation_seed": 42,
+    "generation_temperature": 0.1,
+    "actual_cost_usd": null,
+    "_filename": "EXP-006_20261206T195259654906Z.json"
+  },
+  {
+    "timestamp_utc": "2026-12-06T20:50:41.956439+00:00",
+    "case_id": "SYNTHETIC-002",
+    "issue": "The order_total function calculates the wrong total when an item has a quantity greater than one. It must calculate the sum of each item's unit price multiplied by its quantity. Empty orders must return zero. Preserve the other functions.",
+    "allowed_file": "orders.py",
+    "contract_fingerprint": "73a994be48302019dc84a321c0e7012c52971c8dad5e94bf6d24b93bbfa02786",
+    "original_sha256": "05111d0c5544558d44c6ce74e7a650c81c8e4ebac53ef71679227ce54fa34d26",
+    "max_attempts": 2,
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "proposal_rejected",
+        "reason": "Unterminated string starting at: line 1 column 226 (char 225)"
+      },
+      {
+        "attempt": 2,
+        "status": "proposal_rejected",
+        "reason": "Unterminated string starting at: line 1 column 168 (char 167)"
+      }
+    ],
+    "status": "attempt_limit_reached",
+    "retrieved_evidence": [
+      {
+        "chunk_id": "orders.py:order_total:1-5",
+        "path": "orders.py",
+        "symbol": "order_total",
+        "kind": "FunctionDef",
+        "start_line": 1,
+        "end_line": 5,
+        "text": "def order_total(items):\n    total = 0\n    for price, quantity in items:\n        total += price\n    return total",
+        "semantic_similarity": 0.7878746465544829,
+        "reranker_score": 0.9998912215232849,
+        "reranker_rank": 0,
+        "id": "E1"
+      },
+      {
+        "chunk_id": "orders.py:item_count:8-9",
+        "path": "orders.py",
+        "symbol": "item_count",
+        "kind": "FunctionDef",
+        "start_line": 8,
+        "end_line": 9,
+        "text": "def item_count(items):\n    return sum(quantity for _, quantity in items)",
+        "semantic_similarity": 0.6823717736428552,
+        "reranker_score": 0.6544191241264343,
+        "reranker_rank": 1,
+        "id": "E2"
+      },
+      {
+        "chunk_id": "orders.py:is_empty:16-17",
+        "path": "orders.py",
+        "symbol": "is_empty",
+        "kind": "FunctionDef",
+        "start_line": 16,
+        "end_line": 17,
+        "text": "def is_empty(items):\n    return len(items) == 0",
+        "semantic_similarity": 0.5828108634905627,
+        "reranker_score": 0.15977968275547028,
+        "reranker_rank": 2,
+        "id": "E3"
+      },
+      {
+        "chunk_id": "orders.py:format_total:12-13",
+        "path": "orders.py",
+        "symbol": "format_total",
+        "kind": "FunctionDef",
+        "start_line": 12,
+        "end_line": 13,
+        "text": "def format_total(total):\n    return f\"${total:.2f}\"",
+        "semantic_similarity": 0.6595634548028678,
+        "reranker_score": 0.04763678461313248,
+        "reranker_rank": 3,
+        "id": "E4"
+      }
+    ],
+    "source_unchanged": true,
+    "experiment_id": "EXP-007",
+    "dataset_type": "synthetic_evidence_addressed_repair",
+    "retrieval_metrics": [
+      {
+        "operation": "encode",
+        "model": "BAAI/bge-m3",
+        "elapsed_seconds": 1.8495538999995915,
+        "item_count": 4
+      },
+      {
+        "operation": "encode",
+        "model": "BAAI/bge-m3",
+        "elapsed_seconds": 0.3485065000004397,
+        "item_count": 1
+      },
+      {
+        "operation": "rerank",
+        "model": "Qwen/Qwen3-Reranker-0.6B",
+        "elapsed_seconds": 0.4789402999995218,
+        "item_count": 4
+      }
+    ],
+    "generation_model": "Qwen/Qwen3.5-4B",
+    "generation_call_count": 2,
+    "generation_metrics": [
+      {
+        "text": "{\"diagnosis\": \"The order_total function incorrectly sums only the unit prices without multiplying by quantity. It should multiply each price by its corresponding quantity before summing.\", \"evidence_id\": \"E1\", \"replacement\": \"def order_total(items):\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
+        "model": "Qwen/Qwen3.5-4B",
+        "elapsed_seconds": 196.70426039999984,
+        "finish_reason": "length",
+        "usage": {
+          "prompt_tokens": 337,
+          "completion_tokens": 1024,
+          "total_tokens": 1361,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "credits_charged": 167,
+          "rate_book_version": "2026-12-03-production-bootstrap-v70",
+          "credits_charged_decimal": "167.000000"
+        },
+        "ttft_ms": 4457.973003999996,
+        "tpot_ms": 27.105038951171874
+      },
+      {
+        "text": "{\"diagnosis\": \"The order_total function incorrectly sums only the unit prices instead of multiplying each price by its quantity.\", \"evidence_id\": \"E1\", \"replacement\": \"def order_total(items):\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
+        "model": "Qwen/Qwen3.5-4B",
+        "elapsed_seconds": 27.63386189999983,
+        "finish_reason": "length",
+        "usage": {
+          "prompt_tokens": 364,
+          "completion_tokens": 1024,
+          "total_tokens": 1388,
+          "prompt_tokens_details": {
+            "cached_tokens": 320
+          },
+          "credits_charged": 168,
+          "rate_book_version": "2026-12-03-production-bootstrap-v70",
+          "credits_charged_decimal": "168.000000"
+        },
+        "ttft_ms": 79.80719699997962,
+        "tpot_ms": 26.46921924707031
+      }
+    ],
+    "generation_grammar_enabled": true,
+    "generation_seed": 42,
+    "generation_temperature": 0.1,
+    "actual_cost_usd": null,
+    "_filename": "EXP-007_20261206T205041935707Z.json"
+  },
+  {
+    "timestamp_utc": "2026-12-06T22:51:25.931417+00:00",
+    "case_id": "SYNTHETIC-002",
+    "issue": "The order_total function calculates the wrong total when an item has a quantity greater than one. It must calculate the sum of each item's unit price multiplied by its quantity. Empty orders must return zero. Preserve the other functions.",
+    "allowed_file": "orders.py",
+    "contract_fingerprint": "73a994be48302019dc84a321c0e7012c52971c8dad5e94bf6d24b93bbfa02786",
+    "original_sha256": "05111d0c5544558d44c6ce74e7a650c81c8e4ebac53ef71679227ce54fa34d26",
+    "max_attempts": 1,
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "proposal_rejected",
+        "reason": "Generation reached its token limit."
+      }
+    ],
+    "status": "attempt_limit_reached",
+    "retrieved_evidence": [
+      {
+        "chunk_id": "orders.py:order_total:1-5",
+        "path": "orders.py",
+        "symbol": "order_total",
+        "kind": "FunctionDef",
+        "start_line": 1,
+        "end_line": 5,
+        "text": "def order_total(items):\n    total = 0\n    for price, quantity in items:\n        total += price\n    return total",
+        "semantic_similarity": 0.7878746465544829,
+        "reranker_score": 0.9998912215232849,
+        "reranker_rank": 0,
+        "id": "E1"
+      },
+      {
+        "chunk_id": "orders.py:item_count:8-9",
+        "path": "orders.py",
+        "symbol": "item_count",
+        "kind": "FunctionDef",
+        "start_line": 8,
+        "end_line": 9,
+        "text": "def item_count(items):\n    return sum(quantity for _, quantity in items)",
+        "semantic_similarity": 0.6823717736428552,
+        "reranker_score": 0.6544191241264343,
+        "reranker_rank": 1,
+        "id": "E2"
+      },
+      {
+        "chunk_id": "orders.py:is_empty:16-17",
+        "path": "orders.py",
+        "symbol": "is_empty",
+        "kind": "FunctionDef",
+        "start_line": 16,
+        "end_line": 17,
+        "text": "def is_empty(items):\n    return len(items) == 0",
+        "semantic_similarity": 0.5828108634905627,
+        "reranker_score": 0.15977968275547028,
+        "reranker_rank": 2,
+        "id": "E3"
+      },
+      {
+        "chunk_id": "orders.py:format_total:12-13",
+        "path": "orders.py",
+        "symbol": "format_total",
+        "kind": "FunctionDef",
+        "start_line": 12,
+        "end_line": 13,
+        "text": "def format_total(total):\n    return f\"${total:.2f}\"",
+        "semantic_similarity": 0.6595634548028678,
+        "reranker_score": 0.04763678461313248,
+        "reranker_rank": 3,
+        "id": "E4"
+      }
+    ],
+    "source_unchanged": true,
+    "experiment_id": "EXP-008",
+    "dataset_type": "synthetic_retrieval_guided_direct_repair",
+    "retrieval_metrics": [
+      {
+        "operation": "encode",
+        "model": "BAAI/bge-m3",
+        "elapsed_seconds": 1.7398704000006546,
+        "item_count": 4
+      },
+      {
+        "operation": "encode",
+        "model": "BAAI/bge-m3",
+        "elapsed_seconds": 0.42108399999779067,
+        "item_count": 1
+      },
+      {
+        "operation": "rerank",
+        "model": "Qwen/Qwen3-Reranker-0.6B",
+        "elapsed_seconds": 0.5234802999984822,
+        "item_count": 4
+      }
+    ],
+    "generation_model": "Qwen/Qwen3.5-4B",
+    "generation_call_count": 1,
+    "generation_metrics": [
+      {
+        "text": "def order_total(items):\n    total = 0\n    for price, quantity in items:\n        total += price * quantity\n    return total\n\ndef order_total(items):\n    total = 0\n    for price, quantity in items:\n        total += price * quantity\n    return total\n\ndef order_total(items):\n    total = 0\n    for price, quantity in items:\n        total += price * quantity\n    return total\n\ndef order_total(items):\n    total = 0\n    for price, quantity in items:\n        total += price * quantity\n    return total\n\ndef order_total(items):\n    total = 0\n    for price, quantity in items:\n        total += price * quantity\n    return total\n\ndef order_total(items):\n    total = 0\n    for price, quantity in items:\n        total += price * quantity\n    return total\n\ndef order_total(items):\n    total = 0\n    for price, quantity in items:\n        total += price * quantity\n    return total\n\ndef order_total(items):\n    total = 0\n    for price, quantity in items:\n        total += price * quantity\n    return total\n\n",
+        "model": "Qwen/Qwen3.5-4B",
+        "elapsed_seconds": 3.705971400002454,
+        "finish_reason": "length",
+        "usage": {
+          "prompt_tokens": 157,
+          "completion_tokens": 256,
+          "total_tokens": 413,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "credits_charged": 44,
+          "rate_book_version": "2026-12-03-production-bootstrap-v70",
+          "credits_charged_decimal": "44.000000"
+        },
+        "ttft_ms": 320.89358200028073,
+        "tpot_ms": 9.4839018203125
+      }
+    ],
+    "generation_grammar_enabled": false,
+    "generation_seed": 42,
+    "generation_temperature": 0.1,
+    "actual_cost_usd": null,
+    "_filename": "EXP-008_20261206T225125923256Z.json"
+  },
+  {
+    "experiment_id": "EXP-009",
+    "timestamp_utc": "2026-12-07T04:28:52.119363+00:00",
+    "mode": "offline_model_output_recovery",
+    "source_experiment": "EXP-008_20261206T225125923256Z.json",
+    "source_report_sha256": "33702110a9b1d6c65302c1d1cbbdc59b0a837fc35419a8571d5db344e6818c14",
+    "generation_model": "Qwen/Qwen3.5-4B",
+    "original_finish_reason": "length",
+    "identical_function_count": 8,
+    "function_name": "order_total",
+    "signature_preserved": true,
+    "syntax_valid": true,
+    "candidate_sha256": "b8a2fb6b42e81d9a43d681e912c91593f473c8dda7b9bf3fad8973bfd69bfe96",
+    "new_inference_calls": 0,
+    "additional_inference_cost_usd": 0,
+    "behavioural_verification": "pending",
+    "status": "candidate_recovered",
+    "_filename": "EXP-009_20261207T042852124404Z.json"
+  },
+  {
+    "experiment_id": "EXP-010",
+    "timestamp_utc": "2026-12-07T04:48:23.830135+00:00",
+    "mode": "offline_replay_of_live_model_output",
+    "dataset_type": "synthetic_controlled_repair",
+    "case_id": "SYNTHETIC-002",
+    "generation_model": "Qwen/Qwen3.5-4B",
+    "source_experiment": "EXP-008_20261206T225125923256Z.json",
+    "recovery_experiment": "EXP-009_20261207T042852124404Z.json",
+    "contract_fingerprint": "73a994be48302019dc84a321c0e7012c52971c8dad5e94bf6d24b93bbfa02786",
+    "approval_id": "3b7fadc8799e3c8dfc20797a4bdfa2eabfe799edf3f4dc169f979b278145e7b9",
+    "human_approved": true,
+    "original_sha256": "05111d0c5544558d44c6ce74e7a650c81c8e4ebac53ef71679227ce54fa34d26",
+    "candidate_sha256": "1538eb33c544b4c742c54da931f838e222c4fcd344a0a11a0fe81392c4a2dcc2",
+    "candidate_artifact_sha256": "b8a2fb6b42e81d9a43d681e912c91593f473c8dda7b9bf3fad8973bfd69bfe96",
+    "baseline": {
+      "case_id": "SYNTHETIC-002",
+      "contract_fingerprint": "73a994be48302019dc84a321c0e7012c52971c8dad5e94bf6d24b93bbfa02786",
+      "regression": {
+        "passed": false,
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "Traceback (most recent call last):\n  File \"<stdin>\", line 37, in <module>\nAssertionError\n",
+        "elapsed_seconds": 1.0040961999984575,
+        "timed_out": false
+      },
+      "independent": {
+        "passed": false,
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "Traceback (most recent call last):\n  File \"<stdin>\", line 38, in <module>\nAssertionError\n",
+        "elapsed_seconds": 0.6919799000024796,
+        "timed_out": false
+      },
+      "accepted": false
+    },
+    "repaired": {
+      "case_id": "SYNTHETIC-002",
+      "contract_fingerprint": "73a994be48302019dc84a321c0e7012c52971c8dad5e94bf6d24b93bbfa02786",
+      "regression": {
+        "passed": true,
+        "returncode": 0,
+        "stdout": "[verification marker]\n",
+        "stderr": "",
+        "elapsed_seconds": 0.7309097999968799,
+        "timed_out": false
+      },
+      "independent": {
+        "passed": true,
+        "returncode": 0,
+        "stdout": "[verification marker]\n",
+        "stderr": "",
+        "elapsed_seconds": 0.6539252000002307,
+        "timed_out": false
+      },
+      "accepted": true
+    },
+    "source_unchanged": true,
+    "diff": "--- original/orders.py\n+++ candidate/orders.py\n@@ -1,7 +1,7 @@\n def order_total(items):\r\n     total = 0\r\n     for price, quantity in items:\r\n-        total += price\r\n+        total += price * quantity\r\n     return total\r\n \r\n \r\n",
+    "new_inference_calls": 0,
+    "additional_inference_cost_usd": 0,
+    "status": "verified",
+    "_filename": "EXP-010_20261207T044823830135Z.json"
+  }
+]

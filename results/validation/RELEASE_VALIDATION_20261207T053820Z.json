@@ -1,0 +1,143 @@
+{
+  "project": "AXIOM",
+  "version": "0.1.0",
+  "timestamp_utc": "2026-12-07T05:38:22.468726+00:00",
+  "python_version": "3.12.10",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "sie_sdk_version": "0.11.6",
+  "compiled_python_files": 47,
+  "tests": {
+    "total": 88,
+    "passed": 88,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "successful": true
+  },
+  "docker": {
+    "returncode": 0,
+    "stdout": "29.7.2",
+    "stderr": ""
+  },
+  "sandbox_image": {
+    "returncode": 0,
+    "stdout": "sha256:1b668429b3511ab407d8e00648891631b0b1a4d7e15e3ca70f38ab5b91ad4ab4",
+    "stderr": ""
+  },
+  "ui_files": {
+    "demo/server.py": true,
+    "demo/static/index.html": true,
+    "demo/static/app.css": true,
+    "demo/static/app.js": true
+  },
+  "verified_repair_reports": [
+    {
+      "filename": "EXP-010_20261207T044823830135Z.json",
+      "experiment_id": "EXP-010",
+      "status": "verified",
+      "sha256": "26811c3c72b828f79a7c347ff62d2db07c504913f8d26bb7c6aba1536e6bb550"
+    }
+  ],
+  "experiment_reports": [
+    {
+      "filename": "EXP-002.json",
+      "experiment_id": "EXP-002",
+      "status": null,
+      "sha256": "01abedbedfb2d8b20153a48f74575eb22d7344d03386c0d326624d5ba5237fb1"
+    },
+    {
+      "filename": "EXP-003.json",
+      "experiment_id": "EXP-003",
+      "status": "failed",
+      "sha256": "0d0748d3c2aace08d8e0291e2d42924b5f9a47cc7fa2c3a926986962105bb0dd"
+    },
+    {
+      "filename": "EXP-003_attempt-01.json",
+      "experiment_id": "EXP-003",
+      "status": "failed",
+      "sha256": "0d0748d3c2aace08d8e0291e2d42924b5f9a47cc7fa2c3a926986962105bb0dd"
+    },
+    {
+      "filename": "EXP-003_attempt-02.json",
+      "experiment_id": "EXP-003",
+      "status": "proposal_validated",
+      "sha256": "d8baeb0cd37aeb21b3a36ab125a08a39204ad673bd88d23606840787b2e2b0e9"
+    },
+    {
+      "filename": "EXP-004.json",
+      "experiment_id": "EXP-004",
+      "status": null,
+      "sha256": "0450efeca25005f62700b3d8c25573411092dec9ae192e655df7ad1ed649a2ae"
+    },
+    {
+      "filename": "EXP-004_previous_20261206_192909.json",
+      "experiment_id": "EXP-004",
+      "status": null,
+      "sha256": "da1c1e329d5701d8866a849c89b853c3dd610211d552789a42d1f12d29b991a2"
+    },
+    {
+      "filename": "EXP-004_previous_20261206_194238.json",
+      "experiment_id": "EXP-004",
+      "status": null,
+      "sha256": "58d1e2012434cc8d314f2254750d73279df9c8d342807fb4b7ccac6d9d69a15a"
+    },
+    {
+      "filename": "EXP-005.json",
+      "experiment_id": "EXP-005",
+      "status": "preparation_rejected",
+      "sha256": "edc768aa8908b284173eb0d0d047decd5b130a117ce11e7841a43cad45f6de21"
+    },
+    {
+      "filename": "EXP-006_20261206T190146333627Z.json",
+      "experiment_id": "EXP-006",
+      "status": "attempt_limit_reached",
+      "sha256": "af9d2b280b0fdcda18e51b901f260fd0c51c75ab1e4a3c896e1bf24f7a780f97"
+    },
+    {
+      "filename": "EXP-006_20261206T190641747069Z.json",
+      "experiment_id": "EXP-006",
+      "status": "attempt_limit_reached",
+      "sha256": "c008e4c7434877ecfc87de473277c4ecf84498ca106fa977a495eed3ea73a21d"
+    },
+    {
+      "filename": "EXP-006_20261206T193409849252Z.json",
+      "experiment_id": "EXP-006",
+      "status": "attempt_limit_reached",
+      "sha256": "d05af4c55acae3be403976ec1c025dd842edae68f59769a51547e98361e2ec5a"
+    },
+    {
+      "filename": "EXP-006_20261206T195259654906Z.json",
+      "experiment_id": "EXP-006",
+      "status": "execution_error",
+      "sha256": "48777575a545e676ed18f447a4d5933d0f60261beb5adb459b8f558385375858"
+    },
+    {
+      "filename": "EXP-007_20261206T205041935707Z.json",
+      "experiment_id": "EXP-007",
+      "status": "attempt_limit_reached",
+      "sha256": "e7ed452c9689c56bc00c50e42c7819ddbfa4d1607df8b15a993a101ce4bf1764"
+    },
+    {
+      "filename": "EXP-008_20261206T225125923256Z.json",
+      "experiment_id": "EXP-008",
+      "status": "attempt_limit_reached",
+      "sha256": "33702110a9b1d6c65302c1d1cbbdc59b0a837fc35419a8571d5db344e6818c14"
+    },
+    {
+      "filename": "EXP-009_20261207T042852124404Z.json",
+      "experiment_id": "EXP-009",
+      "status": "candidate_recovered",
+      "sha256": "07896c6822e268d5071ddc241ecc4c009c996cd025f7e8ad90c0a59a6b313ddf"
+    },
+    {
+      "filename": "EXP-010_20261207T044823830135Z.json",
+      "experiment_id": "EXP-010",
+      "status": "verified",
+      "sha256": "26811c3c72b828f79a7c347ff62d2db07c504913f8d26bb7c6aba1536e6bb550"
+    }
+  ],
+  "live_inference_enabled": false,
+  "new_inference_calls": 0,
+  "additional_inference_cost_usd": 0,
+  "release_validation": "passed"
+}

@@ -1,0 +1,81 @@
+{
+  "experiment_id": "EXP-004",
+  "dataset_type": "synthetic_controlled_experiment",
+  "timestamp_utc": "2026-12-06T18:42:41.243784+00:00",
+  "execution_image": "python:3.12-alpine",
+  "contract_fingerprint": "48e702e214918e29b4a74b1cd04e31ec6a2c1af3f9e9fefa51c17986ee22214c",
+  "candidates": [
+    {
+      "case_id": "SYNTHETIC-001",
+      "contract_fingerprint": "48e702e214918e29b4a74b1cd04e31ec6a2c1af3f9e9fefa51c17986ee22214c",
+      "regression": {
+        "passed": false,
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "Traceback (most recent call last):\n  File \"<stdin>\", line 6, in <module>\nAssertionError\n",
+        "elapsed_seconds": 3.92975720000004,
+        "timed_out": false
+      },
+      "independent": {
+        "passed": false,
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "Traceback (most recent call last):\n  File \"<stdin>\", line 6, in <module>\nAssertionError\n",
+        "elapsed_seconds": 3.172510500000044,
+        "timed_out": false
+      },
+      "accepted": false,
+      "candidate": "original_defect",
+      "candidate_origin": "human_defined_control",
+      "baseline_accepted": false
+    },
+    {
+      "case_id": "SYNTHETIC-001",
+      "contract_fingerprint": "48e702e214918e29b4a74b1cd04e31ec6a2c1af3f9e9fefa51c17986ee22214c",
+      "regression": {
+        "passed": true,
+        "returncode": 0,
+        "stdout": "[verification marker]\n",
+        "stderr": "",
+        "elapsed_seconds": 3.268638799999735,
+        "timed_out": false
+      },
+      "independent": {
+        "passed": false,
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "Traceback (most recent call last):\n  File \"<stdin>\", line 6, in <module>\nAssertionError\n",
+        "elapsed_seconds": 2.5442769999999655,
+        "timed_out": false
+      },
+      "accepted": false,
+      "candidate": "hardcoded_repair",
+      "candidate_origin": "human_defined_control",
+      "baseline_accepted": true
+    },
+    {
+      "case_id": "SYNTHETIC-001",
+      "contract_fingerprint": "48e702e214918e29b4a74b1cd04e31ec6a2c1af3f9e9fefa51c17986ee22214c",
+      "regression": {
+        "passed": true,
+        "returncode": 0,
+        "stdout": "[verification marker]\n",
+        "stderr": "",
+        "elapsed_seconds": 2.441602999999759,
+        "timed_out": false
+      },
+      "independent": {
+        "passed": true,
+        "returncode": 0,
+        "stdout": "[verification marker]\n",
+        "stderr": "",
+        "elapsed_seconds": 3.265327099999922,
+        "timed_out": false
+      },
+      "accepted": true,
+      "candidate": "general_repair",
+      "candidate_origin": "human_defined_control",
+      "baseline_accepted": true
+    }
+  ]
+}

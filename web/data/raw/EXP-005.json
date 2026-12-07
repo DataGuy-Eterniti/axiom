@@ -1,0 +1,25 @@
+{
+  "experiment_id": "EXP-005",
+  "dataset_type": "synthetic_live_response_replay",
+  "timestamp_utc": "2026-12-06T18:15:36.795005+00:00",
+  "source_experiment": "results\\raw\\EXP-003_attempt-02.json",
+  "source_sha256": "d8baeb0cd37aeb21b3a36ab125a08a39204ad673bd88d23606840787b2e2b0e9",
+  "additional_api_calls": 0,
+  "status": "preparation_rejected",
+  "schema_validated": true,
+  "error_type": "PatchRejected",
+  "reason": "Expected one matching anchor; found 0.",
+  "source_unchanged": true,
+  "anchor_counts": [
+    {
+      "path": "calculator.py",
+      "original": "def percentage(value, value, total):\", ",
+      "occurrences": 0
+    },
+    {
+      "path": "calculator.py",
+      "original": "return value / total",
+      "occurrences": 1
+    }
+  ]
+}

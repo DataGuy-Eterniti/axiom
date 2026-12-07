@@ -1,0 +1,4 @@
+candidate,Regression,Independent,Acceptance
+Original defect,0,0,0
+Hardcoded repair,1,0,0
+General repair,1,1,1

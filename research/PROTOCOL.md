@@ -2,37 +2,62 @@
 
 ## Research objective
 
-Investigate whether protected verification contracts
-and specialist inference improve autonomous software
-repair reliability and computational efficiency.
+Investigate whether evidence-constrained software repair,
+specialist inference orchestration and protected behavioural
+verification can improve the reliability of agentic engineering.
 
-## Primary endpoint
+## Research questions
 
-Independently verified repair rate.
+- RQ1: Can specialist semantic retrieval and reranking identify
+  defect-relevant source code?
+- RQ2: Can independently specified behavioural checks reject
+  incorrect repairs that pass existing regression tests?
+- RQ3: Can structurally recoverable model output be transformed
+  into a usable candidate without additional inference?
+- RQ4: Can human authorization and fingerprint-protected evidence
+  support reproducible repair evaluation?
 
-## Secondary endpoints
+## Completed exploratory methodology
 
-- Incorrect patch acceptance
-- Regression failures
-- Token consumption
-- Inference cost
-- Execution latency
-- Prohibited-action prevention
+The hackathon evaluation uses controlled synthetic Python defects,
+live SIE retrieval and generation, deterministic structural analysis,
+human authorization and restricted Docker verification.
 
-## Experimental configurations
+The evaluation compares defective implementations, human-defined
+controls and a recovered model-generated repair.
 
-A: Conventional repair agent.
-B: Repair agent with SIE.
-C: Repair agent with protected contracts.
-D: Full AXIOM architecture.
+## Experimental controls
 
-## Experimental integrity
+- Original defective implementation.
+- Narrow hardcoded repair.
+- General human-defined repair.
+- Recovered model-generated repair.
+- Fingerprint-matched verification contracts.
 
-Use equivalent task budgets and repository snapshots.
-Prevent access to hidden evaluation tests and reference patches.
-Preserve negative and inconclusive results.
-Record model versions, configurations and actual costs.
+## Recorded outcomes
 
-## Current status
+- Retrieval ranking and similarity scores.
+- Specialist reranking scores.
+- Inference and verification latency.
+- Regression and independent check outcomes.
+- Candidate acceptance decisions.
+- Source and contract integrity.
+- Available inference resource measurements.
 
-Protocol proposed. No comparative experiments completed.
+## Future confirmatory evaluation
+
+A subsequent research study should use real software defects,
+prespecified held-out cases, comparable repair agents and repeated
+trials under controlled resource budgets.
+
+Planned analyses include retrieval ablation, independent verification
+ablation, recovery ablation, repair success rates, false acceptance,
+statistical uncertainty and cost-effectiveness.
+
+These are future experiments, not completed results.
+
+## Integrity commitments
+
+Failed experiments remain part of the research record.
+Exploratory examples are not represented as held-out benchmarks.
+No statistical superiority or general security guarantee is claimed.

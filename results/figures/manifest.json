@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-06T13:38:11.264794+00:00",
+  "generated_utc": "2026-12-06T18:16:08.312168+00:00",
   "matplotlib_version": "3.11.2",
   "figures": [
     {
@@ -10,13 +10,13 @@
     },
     {
       "file": "results/figures/FIG-001_semantic_retrieval.svg",
-      "sha256": "bc2f8974628ca39e246942559f330b01ce819b88c42d167ca0b24644909bdd3f",
+      "sha256": "ed94f8d598894a43be502834819edf33984ceb04ad447674d9adf3bdaee46e35",
       "source": "results/raw/EXP-002.json",
       "caption": "Cosine similarity for three synthetic code documents. Green indicates the expected relevant document. A single query does not establish general retrieval performance."
     },
     {
       "file": "results/figures/FIG-001_semantic_retrieval.pdf",
-      "sha256": "6fcbdddaa6c703f36bdaaa5d9fbdd7f0a93b99274a2b79c2c2ee19b580986894",
+      "sha256": "a187159cd4ef90b9e12a393be1035da76cbd91dc0bbdfa524f24fe85eb7bd263",
       "source": "results/raw/EXP-002.json",
       "caption": "Cosine similarity for three synthetic code documents. Green indicates the expected relevant document. A single query does not establish general retrieval performance."
     },
@@ -28,13 +28,13 @@
     },
     {
       "file": "results/figures/FIG-002_specialist_reranking.svg",
-      "sha256": "5575ce80706eda41f345fe7dc9374c83f8525145e0e52d1c9c031fd3946f8892",
+      "sha256": "c5b98094c8f34ad53daa5dcb41314eb73d02bf4d7ce28af34166ea4e98c7624b",
       "source": "results/raw/EXP-002.json",
       "caption": "Reranker scores for three synthetic code documents. Scores are not calibrated probabilities and are not directly comparable to cosine similarity."
     },
     {
       "file": "results/figures/FIG-002_specialist_reranking.pdf",
-      "sha256": "11da81b33079e16cac0bd165cb1e3817aa2a3947f6b31f0d4efca378696569a1",
+      "sha256": "1b78709b1f73ec7ebd06d6d69e3be9702aefb644a1ffaa9a09612f5dcbf61720",
       "source": "results/raw/EXP-002.json",
       "caption": "Reranker scores for three synthetic code documents. Scores are not calibrated probabilities and are not directly comparable to cosine similarity."
     },
@@ -46,33 +46,87 @@
     },
     {
       "file": "results/figures/FIG-003_inference_latency.svg",
-      "sha256": "9d50a9de171965c409abfea7264a7b9d4ae6317095ce0f0348ad3082cd77976b",
+      "sha256": "c0fa4af30097fcb34e3d3a6bf41348894b96ee2ba979a2c1eb1979fe89b8840c",
       "source": "results/raw/EXP-002.json",
       "caption": "Client-observed elapsed time for each SIE operation during EXP-002. This is a single run, not a latency distribution or throughput benchmark."
     },
     {
       "file": "results/figures/FIG-003_inference_latency.pdf",
-      "sha256": "84af355ebed26194c6734de57e3d8fee591aa826afeef0e8e59d7f825776cd4b",
+      "sha256": "8f52babf8e89d7c6b8db5cbf39fe88250d9349054f0066f29965f7469d730440",
       "source": "results/raw/EXP-002.json",
       "caption": "Client-observed elapsed time for each SIE operation during EXP-002. This is a single run, not a latency distribution or throughput benchmark."
     },
     {
       "file": "results/figures/FIG-004_automated_test_execution.png",
-      "sha256": "8316122d4f19900e4cd950ffa79a34a31dd1f0eec83a59456aff0757dc8db7cf",
+      "sha256": "a744c37fc10368cb2eafc439e97f91e22bbff719dad537f17d2432cc14f2e422",
       "source": "results/raw/test_execution.json",
       "caption": "Observed automated test outcomes by test class. Passing tests do not establish code coverage, complete security, or real-world repair accuracy."
     },
     {
       "file": "results/figures/FIG-004_automated_test_execution.svg",
-      "sha256": "77b3cf7fbb3d3669caf0795f597d10aeb706328c6b11e0cba7e3b13a911b8e99",
+      "sha256": "ffb80ea377d458a27d56317b7e8c7dd00f5e3a9c93b7156ba768447f1e1ad49b",
       "source": "results/raw/test_execution.json",
       "caption": "Observed automated test outcomes by test class. Passing tests do not establish code coverage, complete security, or real-world repair accuracy."
     },
     {
       "file": "results/figures/FIG-004_automated_test_execution.pdf",
-      "sha256": "2ad65f1d6953fcd604fcd0544998199d75b0ab6c60c6a8b43685ac4932c4fdb9",
+      "sha256": "322fe7c655156689953e862a4f36ebb9448e4488bfdc0b2f3897e92ded2b02be",
       "source": "results/raw/test_execution.json",
       "caption": "Observed automated test outcomes by test class. Passing tests do not establish code coverage, complete security, or real-world repair accuracy."
+    },
+    {
+      "file": "FIG-005_behavioural_controls.png",
+      "caption": "Regression tests alone can miss incorrect repairs. Controlled synthetic experiment.",
+      "source": "results/raw/EXP-004.json",
+      "sha256": "44cff11cd18a2cf9edcfd46483aabe098312d74e5528107ab6e35a61e73a1805"
+    },
+    {
+      "file": "FIG-005_behavioural_controls.svg",
+      "caption": "Regression tests alone can miss incorrect repairs. Controlled synthetic experiment.",
+      "source": "results/raw/EXP-004.json",
+      "sha256": "012a97607042b05884aaf90a88e60654bf99593f0a984a10a2091d83e8e2e1b5"
+    },
+    {
+      "file": "FIG-005_behavioural_controls.pdf",
+      "caption": "Regression tests alone can miss incorrect repairs. Controlled synthetic experiment.",
+      "source": "results/raw/EXP-004.json",
+      "sha256": "f3f758ef24217da6bec4bb430b89970f00ddb57ac4a180e6dbe7e8ec1c6753a1"
+    },
+    {
+      "file": "FIG-006_verified_model_repair.png",
+      "caption": "Behavioural verification of a recovered model repair. Controlled synthetic experiment.",
+      "source": "results/raw/EXP-010_20261207T044823830135Z.json",
+      "sha256": "28c74eb007b473118cb73e09c440ff2c428edaa69115721d0e51781c451e7450"
+    },
+    {
+      "file": "FIG-006_verified_model_repair.svg",
+      "caption": "Behavioural verification of a recovered model repair. Controlled synthetic experiment.",
+      "source": "results/raw/EXP-010_20261207T044823830135Z.json",
+      "sha256": "8bc8201655e5c1b47c516eb58d9d5a8d67eeb2a64a32b5f0bd2f230f4c340bfd"
+    },
+    {
+      "file": "FIG-006_verified_model_repair.pdf",
+      "caption": "Behavioural verification of a recovered model repair. Controlled synthetic experiment.",
+      "source": "results/raw/EXP-010_20261207T044823830135Z.json",
+      "sha256": "45dcd9f104b236eb777ac626a71d749d5515a47f4e622c7dc29d24fa3cd12137"
+    },
+    {
+      "file": "FIG-007_verification_latency.png",
+      "caption": "Recorded Docker verification latency for EXP-010. Single observation per condition.",
+      "source": "results/raw/EXP-010_20261207T044823830135Z.json",
+      "sha256": "eb16f885b42a3029afa64f9754d6b6dc34e05673cf425da04dd9d86cf45c248b"
+    },
+    {
+      "file": "FIG-007_verification_latency.svg",
+      "caption": "Recorded Docker verification latency for EXP-010. Single observation per condition.",
+      "source": "results/raw/EXP-010_20261207T044823830135Z.json",
+      "sha256": "83ebdc57b5628f9aa1ecdbe699c5830d5b8e3c283afe242bee7182d204624077"
+    },
+    {
+      "file": "FIG-007_verification_latency.pdf",
+      "caption": "Recorded Docker verification latency for EXP-010. Single observation per condition.",
+      "source": "results/raw/EXP-010_20261207T044823830135Z.json",
+      "sha256": "69aee44580ad27b42aaf411e656b123523fc6e36cd632058aa777d9071f2db67"
     }
   ]
 }
